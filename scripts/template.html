@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>%%TITLE%%</title>
+<meta name="description" content="%%DESC%%">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://jitan-lab-lab.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="時短買い物ラボ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="%%TITLE%%">
+<meta property="og:description" content="%%DESC%%">
+<meta property="og:url" content="https://jitan-lab-lab.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M18 22h28l-3 22H21z' fill='%23ffd814'/%3E%3Cpath d='M25 22c0-6 3-10 7-10s7 4 7 10' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="%%ASSET_PREFIX%%assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="%%HOME%%">
+      <span class="brand-mark" aria-hidden="true">🛍</span>
+      <span>時短買い物ラボ</span>
+    </a>
+    <span class="updated">最終更新 <time datetime="%%UPDATED_ISO%%">%%UPDATED_LABEL%%</time></span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="pr-note" role="note">
+    <span class="pr-badge">PR</span>
+    ※本記事はAmazonアソシエイト・プログラムに参加しています。価格・ポイントは%%UPDATED_LABEL%%時点のAmazon.co.jpでの表示です。キャンペーンの条件は、キャンペーン会場や各商品ページの最新情報でご確認ください。
+  </p>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="hero-kicker">%%CAMPAIGN_NAME%% <span class="hero-week">%%WEEK%%</span></p>
+    <h1 id="hero-title" class="hero-title">Kindleまとめ買い<br><span class="hero-em">黒字チェックリスト</span></h1>
+
+    <div class="hero-flow" aria-label="%%NUM_BOOKS%%冊買うと、%%TOTAL_PRICE%%円で%%TOTAL_RETURN%%ポイント戻る">
+      <div class="hero-flow-item">
+        <span>%%NUM_BOOKS%%冊計 支払い</span>
+        <b>%%TOTAL_PRICE%%円</b>
+      </div>
+      <span class="hero-flow-arrow" aria-hidden="true">→</span>
+      <div class="hero-flow-item">
+        <span>戻るポイント</span>
+        <b>%%TOTAL_RETURN%%pt</b>
+      </div>
+    </div>
+
+    <p class="hero-net"><span>差し引き</span><b>実質 +%%NET%%pt</b></p>
+    <p class="hero-sub">手持ち<strong>0pt</strong>でもカード払い<strong>約%%CARD_TOTAL%%円</strong>で回せます</p>
+
+    <ul class="hero-stats">
+      <li><span>支払額の合計</span><b>%%TOTAL_PRICE%%円</b></li>
+      <li><span>本ごとのポイント</span><b>%%TOTAL_POINTS%%pt</b></li>
+      <li><span>上乗せ%%BONUS_RATE%%%</span><b>%%BONUS%%pt</b></li>
+    </ul>
+
+    <p class="hero-deadline"><span aria-hidden="true">⏰</span> %%WEEK%%は <strong>%%DEADLINE_LABEL%%</strong> まで</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-amazon" href="%%VENUE_URL%%" target="_blank" rel="nofollow sponsored noopener">キャンペーン会場をひらく</a>
+      <a class="btn btn-ghost" href="#checklist">%%NUM_BOOKS%%冊チェックリストへ ↓</a>
+    </div>
+  </section>
+
+  <nav class="toc" aria-label="ページ内メニュー">
+    <a href="#steps">やり方3ステップ</a>
+    <a href="#checklist">チェックリスト%%NUM_BOOKS%%冊</a>
+    <a href="#spares">予備の本7冊</a>
+    <a href="#pay">持ち出し表</a>
+    <a href="#campaign">キャンペーン概要</a>
+    <a href="#cautions">注意点</a>
+  </nav>
+
+  <section class="section" id="steps" aria-labelledby="steps-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📝</span>
+      <h2 id="steps-h">やることは3つだけ</h2>
+    </div>
+    <p class="sec-lead">エントリー → 支払い設定 → 1冊ずつ購入。この順番だけ守れば大丈夫です。</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-no" aria-hidden="true">1</div>
+        <div>
+          <h3>キャンペーン会場でエントリー確認</h3>
+          <p>上の会場URLを開いてAmazonにログイン。<strong>「エントリー済み」</strong>と表示されていればOKです。出ていない場合はエントリーボタンを押します。<strong>エントリー前に買った本は冊数に数えられません。</strong></p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no" aria-hidden="true">2</div>
+        <div>
+          <h3>Kindle支払い設定で「Amazonポイント」にチェック</h3>
+          <p>アカウントサービス →「コンテンツと端末の管理」→「設定」→「Kindleの支払い設定」→「お支払い方法を編集」と進み、Amazonポイントを使う設定にチェックを入れます。戻ってきたポイントを次の1冊にそのまま回せます。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no" aria-hidden="true">3</div>
+        <div>
+          <h3>リストの上から1冊ずつ購入（約20秒待つ）</h3>
+          <p>購入すると、およそ<strong>20秒</strong>でポイントが付きます。付いたポイントを次の1冊に充てるため、まとめてカートに入れず<strong>1冊ずつ買って少し待つ</strong>のがコツ。買った本には下のチェックリストでチェックを付けられます。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="warn" role="note">
+      <p class="warn-title"><span aria-hidden="true">⚠️</span> 買う直前に、この2つを必ず見てください</p>
+      <ol class="warn-list">
+        <li>商品ページの<strong>「獲得予定ポイント」が価格の90%以上</strong>あるか（下がっていたら予備の本に差し替え）</li>
+        <li><strong>「期間限定キャンペーン」</strong>の欄に、まとめ買いの対象であることが表示されているか</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="checklist" aria-labelledby="checklist-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">✅</span>
+      <h2 id="checklist-h">%%UPDATED_LABEL%%時点で還元が生きていた%%NUM_BOOKS%%冊</h2>
+    </div>
+    <p class="sec-lead">還元率が高い順＝そのまま<strong>購入順</strong>です。上から買っていくと、戻ったポイントで次の本を払えるので財布から出るお金を抑えられます。カードはタップで「購入済み」に。<strong>進み具合はこの端末のブラウザに保存されます。</strong></p>
+
+    <div class="progress-card" id="kl-progress" role="region" aria-label="購入済みの進捗">
+      <div class="progress-top">
+        <div class="progress-label">購入済み <span class="progress-count"><b id="kl-count">0</b><span>／%%NUM_BOOKS%%冊</span></span></div>
+        <button type="button" class="reset-btn" id="kl-reset">すべてリセット</button>
+      </div>
+      <div class="progress-track" id="kl-track" role="progressbar" aria-valuemin="0" aria-valuemax="%%NUM_BOOKS%%" aria-valuenow="0" aria-label="購入済みの冊数"><span id="kl-bar"></span></div>
+      <div class="progress-foot">
+        <span id="kl-spent">カード払い目安 <b>0円</b></span>
+        <span id="kl-next" class="progress-next">次は 1冊目</span>
+      </div>
+      <p class="progress-done" id="kl-done" hidden><span aria-hidden="true">🎉</span> %%NUM_BOOKS%%冊そろいました！上乗せ%%BONUS_RATE%%%（%%BONUS%%pt）は週の終わりに付与されます。</p>
+    </div>
+
+    <ol class="books" id="book-list">
+%%BOOK_ITEMS%%
+    </ol>
+
+    <p class="fineprint">※チェックは端末ごとに保存（localStorage）されます。別の端末・ブラウザとは共有されません。商品ページに「購入済み」と出た本は飛ばして、下の予備の本から選んでください。</p>
+  </section>
+
+  <section class="section" id="spares" aria-labelledby="spares-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📚</span>
+      <h2 id="spares-h">予備の本7冊（購入済みだったときの差し替え用）</h2>
+    </div>
+    <p class="sec-lead">すでに持っている本は買えません。上の%%NUM_BOOKS%%冊の商品ページに「購入済み」と出たら、ここから選んで差し替えてください。</p>
+    <ol class="spares">
+%%SPARE_ITEMS%%
+    </ol>
+    <p class="fineprint">※最後の1冊（柔軟なリーダーシップ FLEX）は、まとめ買い対象のバッジが確認できていない本です。使う場合は商品ページの表示を先に確かめてください。</p>
+  </section>
+
+  <section class="section" id="pay" aria-labelledby="pay-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">💰</span>
+      <h2 id="pay-h">上から順に買うと、財布から出るお金は？</h2>
+    </div>
+    <p class="sec-lead">1冊目と2冊目は100%近く戻る本なので、最初の2冊だけカードで払えば、あとはほぼポイントで回せます。手持ち0ptから上から順に買った場合のカード払いです。</p>
+
+    <div class="pay-table-wrap">
+      <table class="pay-table">
+        <thead>
+          <tr><th scope="col">順</th><th scope="col">本</th><th scope="col">価格</th><th scope="col">付くポイント</th><th scope="col">カード払い</th></tr>
+        </thead>
+        <tbody>
+%%PAY_ROWS%%
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pay-summary" aria-label="合計">
+      <div><span>支払額の合計</span><b>%%TOTAL_PRICE%%円</b></div>
+      <div><span>付くポイント</span><b>%%TOTAL_POINTS%%pt</b></div>
+      <div class="pay-summary-main"><span>カード払い合計</span><b>%%CARD_TOTAL%%円</b></div>
+      <div><span>最後に手元に残るポイント</span><b>%%LAST_PURSE%%pt</b></div>
+    </div>
+
+    <p>15冊そろえても、実際に財布から出るのは<strong>%%CARD_TOTAL%%円</strong>ほど。最後に手元には%%LAST_PURSE%%ptが残り、さらに週の終わりに上乗せの<strong>%%BONUS%%pt</strong>が付きます。最初の2冊を買ったあと、約20秒待ってポイントが付いてから次の本へ進むのがポイントです。</p>
+
+    <div class="tip-box">
+      <strong>ポイント払いの注意：</strong>ポイントで払った分が15%の計算対象に入るかどうかは、規約上はっきりしない部分があります。不安な場合は、1冊目をカード払いにして、2冊目以降でポイントを使う形にすると安全です。冊数としては、ポイント払いでも「購入」であれば数えられます。
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">🧮</span>
+      <h2 id="why-h">なぜ黒字になるの？ 数字で見てみます</h2>
+    </div>
+    <p>%%UPDATED_LABEL%%時点で還元率が90%以上の本を集めると、15冊でこうなります。</p>
+
+    <div class="breakdown">
+      <div class="breakdown-row"><span>支払額の合計</span><b>%%TOTAL_PRICE%%円</b></div>
+      <div class="breakdown-row"><span>1冊ごとに戻るポイントの合計</span><b>%%TOTAL_POINTS%%pt</b></div>
+      <div class="breakdown-row"><span>まとめ買いの上乗せ（%%BONUS_RATE%%%）</span><b>%%BONUS%%pt</b></div>
+      <div class="breakdown-row breakdown-total"><span>合計で戻るポイント</span><b>%%TOTAL_RETURN%%pt</b></div>
+      <div class="breakdown-row breakdown-net"><span>差し引き</span><b>+%%NET%%pt</b></div>
+    </div>
+
+    <p>支払った%%TOTAL_PRICE%%円に対して%%TOTAL_RETURN%%ptが戻る計算なので、差し引きで<strong>%%NET%%pt分のプラス</strong>です。しかも、1冊ごとのポイントは購入のたびに付与されるので、戻ったポイントを次の1冊の購入に回していけます。</p>
+    <p>還元率90%の本に15%が上乗せされると、単純計算では105%。これが「実質プラス」と言われている理由です。ただしこの数字は%%UPDATED_LABEL%%時点の価格とポイントで計算したもので、<strong>ポイントは購入する瞬間の表示が優先</strong>されます。日によって、そして本によっては一日で還元率が変わるので、あくまで目安として見てください。</p>
+  </section>
+
+  <section class="section" id="campaign" aria-labelledby="campaign-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📣</span>
+      <h2 id="campaign-h">まずはキャンペーンの全体像</h2>
+    </div>
+
+    <div class="spec">
+      <dl>
+        <dt>名称</dt><dd>%%CAMPAIGN_NAME%%</dd>
+        <dt>期間</dt><dd>%%PERIOD_LABEL%%</dd>
+        <dt>区切り</dt><dd>%%WEEK_RULE%%（%%WEEK%%は%%DEADLINE_LABEL%%まで）</dd>
+        <dt>還元率</dt><dd>%%TIER_RULE%%</dd>
+        <dt>計算の基礎</dt><dd>対象本の購入金額（クーポン適用後・税込）の合計</dd>
+        <dt>上限</dt><dd>1週あたり最大15冊。1人につき各週1回、全5回まで。冊数は週ごとにリセット</dd>
+        <dt>ポイント</dt><dd>%%POINT_TYPE%%</dd>
+        <dt>付与の時期</dt><dd>%%AWARD_TIMING%%</dd>
+        <dt>注意</dt><dd>対象本を返品するとまとめ買い分は無効。Kindle Unlimitedで借りただけでは冊数に数えられません（購入が対象）</dd>
+      </dl>
+    </div>
+
+    <p>ひとつだけ補足すると、このキャンペーンは「対象の人にだけ表示される」企画だそうです。人によっては会場が出なかったり、表示される還元率が違ったりすることがあるようです。買う前には、必ずご自分の会場ページの表示を確認してください。</p>
+
+    <a class="btn btn-amazon btn-venue" href="%%VENUE_URL%%" target="_blank" rel="nofollow sponsored noopener">キャンペーン会場をひらく（要Amazonログイン）</a>
+  </section>
+
+  <section class="section" id="overnight" aria-labelledby="overnight-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">🌙</span>
+      <h2 id="overnight-h">一晩で還元が終わった実例もあります</h2>
+    </div>
+    <p>昨日の時点で高還元だった本が、今朝はこう変わっていました。</p>
+    <ul class="example-list">
+      <li><span class="ex-title">「人生大逆転のヒントは「お札の中の人」に訊け」</span><span class="ex-change">昨日 約90% <span aria-hidden="true">→</span> 今朝 <b>1%</b>（18pt）</span></li>
+      <li><span class="ex-title">「伝える準備」</span><span class="ex-change">昨日 93% <span aria-hidden="true">→</span> 今朝 <b>52%</b>（729pt）</span></li>
+    </ul>
+    <p>同じ本でも、一日でここまで変わります。今日の15冊リストも、明日の朝には変わっている可能性があります。<strong>「見たときが買い時」</strong>と思って、買う直前に必ず数字を確認してください。</p>
+  </section>
+
+  <section class="section" id="not-all" aria-labelledby="not-all-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">🛒</span>
+      <h2 id="not-all-h">読まない本を足さなくて大丈夫</h2>
+    </div>
+    <p>「15冊買えば15%」と聞くと15冊そろえたくなりますが、読まない本を無理に足す必要はありません。<strong>12冊でも同じ15%の段</strong>です。</p>
+    <div class="mini-calc">
+      <p><strong>上から12冊を選んだ場合</strong></p>
+      <p>支払額 約%%TWELVE_PRICE%%円 → 戻るポイント 約%%TWELVE_RETURN%%pt<br>差し引き <strong>約 +%%TWELVE_NET%%pt</strong></p>
+    </div>
+    <p>それに、ポイントは期間限定ポイントで、有効期限は付与された月の翌月末までです。12月に付与された分は<strong>2027年1月31日</strong>までなので、溜め込まずに冬のうちに使うつもりで選んでください。</p>
+  </section>
+
+  <section class="section" id="cautions" aria-labelledby="cautions-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">⚠️</span>
+      <h2 id="cautions-h">気をつけておきたいこと</h2>
+    </div>
+    <ul class="caution-list">
+      <li><strong>エントリーが先。</strong>エントリー前の購入は冊数に入りません。</li>
+      <li><strong>週をまたぐと冊数はゼロに戻ります。</strong>%%WEEK%%は%%DEADLINE_LABEL%%までです。</li>
+      <li>1冊ずつ買っても大丈夫。同じ週の合計冊数で判定されます。</li>
+      <li>「獲得予定ポイント」は買う直前に必ず見る。90%を切っていたら予備の本へ。</li>
+      <li>商品ページの「期間限定キャンペーン」は、1冊1冊確認する。</li>
+      <li>ポイントは期間限定。有効期限は付与された月の翌月末までです。</li>
+      <li>対象本を返品すると、まとめ買い分は無効になります。</li>
+    </ul>
+  </section>
+
+  <section class="section" id="fit" aria-labelledby="fit-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">🧑‍💻</span>
+      <h2 id="fit-h">向いている人・向かない人</h2>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-card fit-good">
+        <h3><span aria-hidden="true">◎</span> 向いている人</h3>
+        <ul>
+          <li>読みたい本が何冊かある人</li>
+          <li>ポイントを次の買い物に回すのが苦にならない人</li>
+          <li>買う直前に数字を確認するひと手間を惜しまない人</li>
+        </ul>
+      </div>
+      <div class="fit-card fit-bad">
+        <h3><span aria-hidden="true">△</span> 向かない人</h3>
+        <ul>
+          <li>読みたい本が1〜2冊しかない人</li>
+          <li>ポイントの有効期限を管理するのが苦手な人</li>
+          <li>還元率を確認する時間を取りたくない人</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="summary" aria-labelledby="summary-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">🎯</span>
+      <h2 id="summary-h">まとめ</h2>
+    </div>
+    <ul class="caution-list">
+      <li><strong>合計（%%NUM_BOOKS%%冊の場合）：</strong>支払%%TOTAL_PRICE%%円 → 本ごとのポイント%%TOTAL_POINTS%%pt＋上乗せ%%BONUS_RATE%%%の%%BONUS%%pt＝合計%%TOTAL_RETURN%%pt（実質+%%NET%%pt）</li>
+      <li>12冊でも15%の段なので、読まない本を無理に足さなくて大丈夫です</li>
+      <li>ポイントは期間限定。有効期限は付与された月の翌月末までです</li>
+    </ul>
+    <p>キャンペーンは2027年1月14日まで続き、毎週金曜に冊数がリセットされて新しい週が始まります。今週に間に合わなくても、第2週以降に同じように狙えます。まずはキャンペーン会場を開いてエントリー状況を確認して、気になる本の「獲得予定ポイント」をのぞいてみてください。</p>
+    <a class="btn btn-amazon btn-venue" href="%%VENUE_URL%%" target="_blank" rel="nofollow sponsored noopener">キャンペーン会場をひらく</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">時短買い物ラボ</p>
+    <p class="footer-contact">お問い合わせ：<a href="mailto:%%CONTACT_EMAIL%%">%%CONTACT_EMAIL%%</a></p>
+    <p class="footer-note">本ページはAmazonアソシエイト・プログラムを利用しています（PR）。価格・ポイントは%%UPDATED_LABEL%%時点のAmazon.co.jpでの表示です。キャンペーン条件・価格・還元率は必ず公式ページと各商品ページで最新情報をご確認ください。</p>
+    <p class="footer-meta">最終更新：<time datetime="%%UPDATED_ISO%%">%%UPDATED_LABEL%%</time> ／ 運営：時短買い物ラボ</p>
+  </div>
+</footer>
+
+<div class="toast" id="kl-toast" role="status" aria-live="polite"></div>
+<script src="%%ASSET_PREFIX%%assets/app.js" defer></script>
+</body>
+</html>

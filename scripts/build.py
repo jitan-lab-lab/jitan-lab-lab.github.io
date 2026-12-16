@@ -1,0 +1,264 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Kindleまとめ買い黒字チェックリスト — 静的サイト生成スクリプト。
+
+使い方:
+    python3 scripts/build.py
+
+入力:
+    data/books.json      … 書籍データ（更新はここだけ触ればOK）
+    scripts/template.html … HTMLテンプレート（%%TOKEN%% を置換）
+出力:
+    index.html             … トップページ（https://jitan-lab-lab.github.io/）
+    kindle-kuroji/index.html … 同じページ（/kindle-kuroji/ でも開けるように）
+
+2時間ごとの自動更新では、data/books.json の updated_at / campaign / books を
+書き換えてから、このスクリプトを実行してコミット・プッシュする。
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_PATH = ROOT / "data" / "books.json"
+TEMPLATE_PATH = ROOT / "scripts" / "template.html"
+OUTPUTS = [
+    (ROOT / "index.html", "", "./"),
+    (ROOT / "kindle-kuroji" / "index.html", "../", "../"),
+]
+
+AMAZON_DP = "https://www.amazon.co.jp/dp/{asin}?tag={tag}"
+
+
+def esc(s) -> str:
+    return html.escape(str(s), quote=True)
+
+
+def yen(n: int) -> str:
+    return f"{int(n):,}"
+
+
+def pct(price: int, points: int) -> str:
+    if not price:
+        return "0.0%"
+    return f"{points / price * 100:.1f}%"
+
+
+def bonus_rate_for(count: int) -> int:
+    """同じ週の冊数に応じた上乗せ率（4〜7冊5%、8〜11冊10%、12〜15冊15%）。"""
+    if count >= 12:
+        return 15
+    if count >= 8:
+        return 10
+    if count >= 4:
+        return 5
+    return 0
+
+
+def simulate_card_payments(books: list[dict]) -> list[dict]:
+    """手持ち0ptから上から順に買ったときのカード払いを計算する。"""
+    purse = 0
+    card_total = 0
+    rows = []
+    for i, b in enumerate(books, 1):
+        price = int(b["price"])
+        points = int(b["points"])
+        card = max(0, price - purse)
+        card_total += card
+        purse = max(0, purse - price) + points
+        rows.append({
+            "rank": i,
+            "book": b,
+            "price": price,
+            "points": points,
+            "card": card,
+            "purse_after": purse,
+        })
+    return rows, card_total, purse
+
+
+def book_html(row: dict, tag: str, is_next: bool) -> str:
+    b = row["book"]
+    asin = esc(b["asin"])
+    title = esc(b["title"])
+    price = row["price"]
+    points = row["points"]
+    card = row["card"]
+    real = max(0, price - points)
+    if card:
+        card_html = f"<b>{yen(card)}円</b>"
+    else:
+        card_html = "<b>0円</b>（ポイントで払える）"
+    url = esc(AMAZON_DP.format(asin=asin, tag=tag))
+    cls = "book is-next" if is_next else "book"
+    return f"""      <li class="{cls}" id="book-{asin}" data-asin="{asin}" data-rank="{row['rank']}" data-price="{price}" data-points="{points}" data-card="{card}">
+        <label class="book-main" for="chk-{asin}">
+          <input type="checkbox" class="chk" id="chk-{asin}" value="{asin}" aria-label="{title}を購入済みにする">
+          <span class="book-info">
+            <span class="book-top">
+              <span class="rank">購入順 {row['rank']}</span>
+              <span class="next-badge">次はこれ</span>
+              <span class="checked-badge">✓ 購入済み</span>
+            </span>
+            <span class="book-title">{title}</span>
+            <span class="book-price"><b>{yen(price)}円</b><span class="arrow" aria-hidden="true">→</span><b>{yen(points)}pt</b><span class="rate">還元率 {pct(price, points)}</span></span>
+            <span class="book-pay">カード払い目安 {card_html}<span class="book-net">実質 {yen(real)}円</span></span>
+          </span>
+        </label>
+        <a class="btn-amazon-sm" href="{url}" target="_blank" rel="nofollow sponsored noopener" aria-label="「{title}」をAmazonで見る">Amazonで見る</a>
+      </li>"""
+
+
+def spare_html(i: int, b: dict, tag: str) -> str:
+    asin = esc(b["asin"])
+    title = esc(b["title"])
+    price = int(b["price"])
+    points = int(b["points"])
+    url = esc(AMAZON_DP.format(asin=asin, tag=tag))
+    flag = b.get("flag")
+    flag_html = f'<span class="spare-flag">{esc(flag)}</span>' if flag else ""
+    return f"""      <li class="spare">
+        <div class="spare-info">
+          <span class="spare-rank">予備{i}</span><a class="spare-title" href="{url}" target="_blank" rel="nofollow sponsored noopener">{title}</a>{flag_html}
+          <span class="spare-meta"><b>{yen(price)}円</b> → <b>{yen(points)}pt</b>（{pct(price, points)}）</span>
+        </div>
+        <a class="btn-amazon-sm" href="{url}" target="_blank" rel="nofollow sponsored noopener" aria-label="「{title}」をAmazonで見る">Amazonで見る</a>
+      </li>"""
+
+
+def pay_row_html(row: dict) -> str:
+    b = row["book"]
+    card = row["card"]
+    pay = "0円（ポイントで払える）" if card == 0 else f"{yen(card)}円"
+    zero = " is-zero" if card == 0 else ""
+    return f"""          <tr>
+            <td>{row['rank']}</td>
+            <td class="t-book" data-label="本">{esc(b['title'])}</td>
+            <td data-label="価格">{yen(row['price'])}円</td>
+            <td data-label="付くポイント">{yen(row['points'])}pt</td>
+            <td class="t-card{zero}" data-label="カード払い">{pay}</td>
+          </tr>"""
+
+
+def build() -> None:
+    data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    template = TEMPLATE_PATH.read_text(encoding="utf-8")
+
+    books = data["books"]
+    spares = data["spares"]
+    tag = data["associate_tag"]
+    n = len(books)
+    if n > 15:
+        raise SystemExit(f"books は最大15冊です（現在 {n} 冊）")
+
+    total_price = sum(int(b["price"]) for b in books)
+    total_points = sum(int(b["points"]) for b in books)
+    rate = bonus_rate_for(n)
+    bonus = int(total_price * rate / 100)
+    total_return = total_points + bonus
+    net = total_return - total_price
+
+    rows, card_total, last_purse = simulate_card_payments(books)
+
+    # 上から12冊を選んだ場合（12冊でも15%の段）
+    top12 = books[:12]
+    p12 = sum(int(b["price"]) for b in top12)
+    pt12 = sum(int(b["points"]) for b in top12)
+    b12 = int(p12 * bonus_rate_for(len(top12)) / 100)
+    r12 = pt12 + b12
+    net12 = r12 - p12
+    net12_round = int(round(net12, -1)) if net12 >= 10 else net12
+
+    updated_iso = str(data["updated_at"])
+    try:
+        updated_label = date.fromisoformat(updated_iso).strftime("%Y/%m/%d")
+    except ValueError:
+        updated_label = updated_iso.replace("-", "/")
+
+    camp = data["campaign"]
+    venue_url = camp["venue_url"]
+    sep = "&" if "?" in venue_url else "?"
+    venue_url_with_tag = f"{venue_url}{sep}tag={tag}"
+
+    site_name = data.get("site_name", "時短買い物ラボ")
+    contact_email = data.get("contact_email", "")
+
+    title = (
+        f"Kindleまとめ買い 黒字チェックリスト｜{n}冊で実質+{yen(net)}pt"
+        f"・{updated_label}更新｜{site_name}"
+    )
+    desc = (
+        f"Kindle本まとめ買いキャンペーン、{updated_label}時点の高還元{n}冊チェックリスト。"
+        f"{yen(total_price)}円で{yen(total_return)}pt戻り実質+{yen(net)}pt。"
+        f"手持ち0ptでもカード払い約{yen(card_total)}円。"
+        "タップで購入済みを管理できます（PR）。"
+    )
+
+    book_items = "\n".join(
+        book_html(row, tag, is_next=(i == 0)) for i, row in enumerate(rows)
+    )
+    spare_items = "\n".join(
+        spare_html(i, b, tag) for i, b in enumerate(spares, 1)
+    )
+    pay_rows = "\n".join(pay_row_html(row) for row in rows)
+
+    tokens = {
+        "TITLE": esc(title),
+        "DESC": esc(desc),
+        "UPDATED_ISO": esc(updated_iso),
+        "UPDATED_LABEL": esc(updated_label),
+        "VENUE_URL": esc(venue_url_with_tag),
+        "NUM_BOOKS": str(n),
+        "TOTAL_PRICE": yen(total_price),
+        "TOTAL_POINTS": yen(total_points),
+        "BONUS_RATE": str(rate),
+        "BONUS": yen(bonus),
+        "TOTAL_RETURN": yen(total_return),
+        "NET": yen(net),
+        "CARD_TOTAL": yen(card_total),
+        "LAST_PURSE": yen(last_purse),
+        "BOOK_ITEMS": book_items,
+        "SPARE_ITEMS": spare_items,
+        "PAY_ROWS": pay_rows,
+        "CAMPAIGN_NAME": esc(camp["name"]),
+        "WEEK": esc(camp["week_label"]),
+        "DEADLINE_LABEL": esc(camp["deadline_label"]),
+        "PERIOD_LABEL": esc(camp["period_label"]),
+        "WEEK_RULE": esc(camp["week_rule"]),
+        "TIER_RULE": esc(camp["tier_rule"]),
+        "POINT_TYPE": esc(camp["point_type"]),
+        "AWARD_TIMING": esc(camp["award_timing"]),
+        "TWELVE_PRICE": yen(p12),
+        "TWELVE_RETURN": yen(r12),
+        "TWELVE_NET": yen(net12_round),
+        "CONTACT_EMAIL": esc(contact_email),
+    }
+
+    for out_path, asset_prefix, home in OUTPUTS:
+        html_text = template
+        for key, value in tokens.items():
+            html_text = html_text.replace(f"%%{key}%%", value)
+        html_text = html_text.replace("%%ASSET_PREFIX%%", asset_prefix)
+        html_text = html_text.replace("%%HOME%%", home)
+        leftover = re.findall(r"%%[A-Z0-9_]+%%", html_text)
+        if leftover:
+            raise SystemExit(f"未置換のトークンがあります: {sorted(set(leftover))}")
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(html_text, encoding="utf-8")
+        print(f"wrote {out_path.relative_to(ROOT)} ({len(html_text):,} chars)")
+
+    print(
+        f"{n}冊 / 支払 {yen(total_price)}円 / 本ポイント {yen(total_points)}pt"
+        f" / 上乗せ{rate}% {yen(bonus)}pt / 合計 {yen(total_return)}pt / 差引 +{yen(net)}pt"
+    )
+    print(f"カード払い合計 {yen(card_total)}円 / 最後に残るポイント {yen(last_purse)}pt")
+    print(f"12冊の場合: 支払 {yen(p12)}円 / 戻る {yen(r12)}pt / 差引 +{yen(net12)}pt（約+{yen(net12_round)}pt）")
+    print(f"予備の本: {len(spares)}冊")
+
+
+if __name__ == "__main__":
+    build()

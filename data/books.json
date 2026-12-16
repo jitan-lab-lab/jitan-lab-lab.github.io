@@ -1,0 +1,154 @@
+{
+  "updated_at": "2026-12-16",
+  "associate_tag": "bohemian0c-22",
+  "site_name": "時短買い物ラボ",
+  "contact_email": "ono.muse.bon@gmail.com",
+  "campaign": {
+    "name": "Kindle本 冬の読書応援まとめ買いキャンペーン",
+    "week_label": "第1週",
+    "deadline_label": "12月17日（木）23:59",
+    "period_label": "2026年12月11日(金)0:00〜2027年1月14日(木)23:59",
+    "week_rule": "金曜0:00〜木曜23:59の1週間ごと・全5回",
+    "tier_rule": "同じ週に4〜7冊で5%、8〜11冊で10%、12〜15冊で15%",
+    "point_type": "期間限定ポイント。有効期限は「付与された月の翌月末」（12月付与分は2027年1月31日まで）",
+    "award_timing": "1冊ごとのポイントは購入ごと、15%の上乗せ分は週が終わってから",
+    "venue_url": "https://www.amazon.co.jp/amz-books/hko-multibuy?campaignType=Multibuy"
+  },
+  "books": [
+    {
+      "asin": "B0CN8ZDD59",
+      "title": "Unlimited（アンリミテッド）制限しない生き方",
+      "price": 499,
+      "points": 498
+    },
+    {
+      "asin": "B0BSFCD2DJ",
+      "title": "SAPIXだから知っている頭のいい子が家でやっていること",
+      "price": 1584,
+      "points": 1583
+    },
+    {
+      "asin": "B0BF4D5Q95",
+      "title": "90日で貯める力をつける本（横山光昭）",
+      "price": 499,
+      "points": 498
+    },
+    {
+      "asin": "B012VRJEAG",
+      "title": "夫が妻に何度も恋をする魔法の習慣",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B086TXC6RM",
+      "title": "東大式ふせん勉強法",
+      "price": 1509,
+      "points": 1389
+    },
+    {
+      "asin": "B07WT3BF3Z",
+      "title": "女も男もあこがれる ハンサム美人な「しぐさ」",
+      "price": 1509,
+      "points": 1389
+    },
+    {
+      "asin": "B075L5Z69K",
+      "title": "○×まんがでスッキリわかる もう怒らない本",
+      "price": 1401,
+      "points": 1289
+    },
+    {
+      "asin": "B014J1IEV2",
+      "title": "リーダーのためのレジリエンス11の鉄則",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B07XSYK3F6",
+      "title": "CHOOSE CIVILITY 結局うまくいくのは、礼儀正しい人である",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B07QZCJKL3",
+      "title": "初めて部下を持ったその日から使える 新米リーダー10のスキル（改訂版）",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B07HBQZTRQ",
+      "title": "永遠美貌（エターナルマドンナ）R45編",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B0B5V2G9TV",
+      "title": "あなたの潜在能力を引き出す20の原則",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B09NVM16L2",
+      "title": "できるリーダーの仕事のルール The Rules of Manage［新版］",
+      "price": 1584,
+      "points": 1446
+    },
+    {
+      "asin": "B0DVFT9T28",
+      "title": "ひらめきはカオスから生まれる",
+      "price": 1980,
+      "points": 1808
+    },
+    {
+      "asin": "B07JH85LT4",
+      "title": "あなたはあなたが使っている言葉でできている",
+      "price": 1683,
+      "points": 1537
+    }
+  ],
+  "spares": [
+    {
+      "asin": "B00UV3TNTA",
+      "title": "賢い人のシンプル節約術",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B07HBW5DK3",
+      "title": "オリジナルシンキング 増補改訂版",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B075L6HPHH",
+      "title": "ゲノム解析は「私」の世界をどう変えるのか？",
+      "price": 1485,
+      "points": 1357
+    },
+    {
+      "asin": "B07BS7VXWZ",
+      "title": "図解 マイナス思考からすぐに抜け出す9つの習慣",
+      "price": 1386,
+      "points": 1266
+    },
+    {
+      "asin": "B08L4WVLDP",
+      "title": "初めての人のための資産運用ガイド［図解ハンディ版］",
+      "price": 1386,
+      "points": 1266
+    },
+    {
+      "asin": "B07XSNDFW3",
+      "title": "転ばぬ先の「足」",
+      "price": 1287,
+      "points": 1175
+    },
+    {
+      "asin": "B0CWJ3TT4G",
+      "title": "柔軟なリーダーシップ FLEX",
+      "price": 2277,
+      "points": 2117,
+      "flag": "対象バッジ要確認"
+    }
+  ]
+}
