@@ -73,7 +73,7 @@
   <nav class="toc" aria-label="ページ内メニュー">
     <a href="#steps">やり方3ステップ</a>
     <a href="#checklist">チェックリスト%%NUM_BOOKS%%冊</a>
-    <a href="#spares">予備の本7冊</a>
+    <a href="#spares">予備の本</a>
     <a href="#pay">持ち出し表</a>
     <a href="#campaign">キャンペーン概要</a>
     <a href="#cautions">注意点</a>
@@ -113,7 +113,7 @@
     <div class="warn" role="note">
       <p class="warn-title"><span aria-hidden="true">⚠️</span> 買う直前に、この2つを必ず見てください</p>
       <ol class="warn-list">
-        <li>商品ページの<strong>「獲得予定ポイント」が価格の90%以上</strong>あるか（下がっていたら予備の本に差し替え）</li>
+        <li>商品ページの<strong>「獲得予定ポイント」が価格の85%以上</strong>あるか（下がっていたら予備の本に差し替え）</li>
         <li><strong>「期間限定キャンペーン」</strong>の欄に、まとめ買いの対象であることが表示されているか</li>
       </ol>
     </div>
@@ -125,6 +125,7 @@
       <h2 id="checklist-h">%%UPDATED_LABEL%%時点で還元が生きていた%%NUM_BOOKS%%冊</h2>
     </div>
     <p class="sec-lead">還元率が高い順＝そのまま<strong>購入順</strong>です。上から買っていくと、戻ったポイントで次の本を払えるので財布から出るお金を抑えられます。カードはタップで「購入済み」に。<strong>進み具合はこの端末のブラウザに保存されます。</strong></p>
+    <p class="fineprint">※%%WEEK%%は、高還元が残っているのが<strong>マンガの続き巻</strong>中心でした（小説・実用書の90%台は12/16でほぼ終了）。そのぶんプラス幅は小さめです。読む予定のない巻まで無理にそろえる必要はありません。</p>
 
     <div class="progress-card" id="kl-progress" role="region" aria-label="購入済みの進捗">
       <div class="progress-top">
@@ -149,13 +150,13 @@
   <section class="section" id="spares" aria-labelledby="spares-h">
     <div class="sec-head">
       <span class="sec-icon" aria-hidden="true">📚</span>
-      <h2 id="spares-h">予備の本7冊（購入済みだったときの差し替え用）</h2>
+      <h2 id="spares-h">予備の本（購入済みだったときの差し替え用）</h2>
     </div>
-    <p class="sec-lead">すでに持っている本は買えません。上の%%NUM_BOOKS%%冊の商品ページに「購入済み」と出たら、ここから選んで差し替えてください。</p>
+    <p class="sec-lead">すでに持っている本は買えません。上の%%NUM_BOOKS%%冊の商品ページに「購入済み」と出たら、ここから選んで差し替えてください。同じシリーズの中で還元が残っている巻です。</p>
     <ol class="spares">
 %%SPARE_ITEMS%%
     </ol>
-    <p class="fineprint">※最後の1冊（柔軟なリーダーシップ FLEX）は、まとめ買い対象のバッジが確認できていない本です。使う場合は商品ページの表示を先に確かめてください。</p>
+    <p class="fineprint">※予備の本も、買う直前に商品ページの「獲得予定ポイント」と「まとめ買い」の表示を確かめてください。還元率が85%を切っている巻は使わないほうが安全です。</p>
   </section>
 
   <section class="section" id="pay" aria-labelledby="pay-h">
@@ -163,7 +164,7 @@
       <span class="sec-icon" aria-hidden="true">💰</span>
       <h2 id="pay-h">上から順に買うと、財布から出るお金は？</h2>
     </div>
-    <p class="sec-lead">1冊目と2冊目は100%近く戻る本なので、最初の2冊だけカードで払えば、あとはほぼポイントで回せます。手持ち0ptから上から順に買った場合のカード払いです。</p>
+    <p class="sec-lead">1冊目はカードで払い、戻ってきたポイントを2冊目に充てます。以降は1冊ごとに足りないぶんだけカードで足せば回せます。手持ち0ptから上から順に買った場合のカード払いです。</p>
 
     <div class="pay-table-wrap">
       <table class="pay-table">
@@ -183,7 +184,7 @@
       <div><span>最後に手元に残るポイント</span><b>%%LAST_PURSE%%pt</b></div>
     </div>
 
-    <p>15冊そろえても、実際に財布から出るのは<strong>%%CARD_TOTAL%%円</strong>ほど。最後に手元には%%LAST_PURSE%%ptが残り、さらに週の終わりに上乗せの<strong>%%BONUS%%pt</strong>が付きます。最初の2冊を買ったあと、約20秒待ってポイントが付いてから次の本へ進むのがポイントです。</p>
+    <p>%%NUM_BOOKS%%冊そろえても、実際に財布から出るのは<strong>%%CARD_TOTAL%%円</strong>ほど。最後に手元には%%LAST_PURSE%%ptが残り、さらに週の終わりに上乗せの<strong>%%BONUS%%pt</strong>が付きます。1冊買ったら約20秒待ってポイントが付いてから次の本へ進むのがポイントです。</p>
 
     <div class="tip-box">
       <strong>ポイント払いの注意：</strong>ポイントで払った分が15%の計算対象に入るかどうかは、規約上はっきりしない部分があります。不安な場合は、1冊目をカード払いにして、2冊目以降でポイントを使う形にすると安全です。冊数としては、ポイント払いでも「購入」であれば数えられます。
@@ -195,7 +196,7 @@
       <span class="sec-icon" aria-hidden="true">🧮</span>
       <h2 id="why-h">なぜ黒字になるの？ 数字で見てみます</h2>
     </div>
-    <p>%%UPDATED_LABEL%%時点で還元率が90%以上の本を集めると、15冊でこうなります。</p>
+    <p>%%UPDATED_LABEL%%時点で還元率が87〜90%の本を集めると、%%NUM_BOOKS%%冊でこうなります。</p>
 
     <div class="breakdown">
       <div class="breakdown-row"><span>支払額の合計</span><b>%%TOTAL_PRICE%%円</b></div>
@@ -206,7 +207,7 @@
     </div>
 
     <p>支払った%%TOTAL_PRICE%%円に対して%%TOTAL_RETURN%%ptが戻る計算なので、差し引きで<strong>%%NET%%pt分のプラス</strong>です。しかも、1冊ごとのポイントは購入のたびに付与されるので、戻ったポイントを次の1冊の購入に回していけます。</p>
-    <p>還元率90%の本に15%が上乗せされると、単純計算では105%。これが「実質プラス」と言われている理由です。ただしこの数字は%%UPDATED_LABEL%%時点の価格とポイントで計算したもので、<strong>ポイントは購入する瞬間の表示が優先</strong>されます。日によって、そして本によっては一日で還元率が変わるので、あくまで目安として見てください。</p>
+    <p>還元率90%の本に15%が上乗せされると単純計算では105%、87%の本でも102%。これが「実質プラス」と言われている理由です。ただしこの数字は%%UPDATED_LABEL%%時点の価格とポイントで計算したもので、<strong>ポイントは購入する瞬間の表示が優先</strong>されます。日によって、そして本によっては一日で還元率が変わるので、あくまで目安として見てください。</p>
   </section>
 
   <section class="section" id="campaign" aria-labelledby="campaign-h">
@@ -237,14 +238,14 @@
   <section class="section" id="overnight" aria-labelledby="overnight-h">
     <div class="sec-head">
       <span class="sec-icon" aria-hidden="true">🌙</span>
-      <h2 id="overnight-h">一晩で還元が終わった実例もあります</h2>
+      <h2 id="overnight-h">半日で還元が終わった実例もあります</h2>
     </div>
-    <p>昨日の時点で高還元だった本が、今朝はこう変わっていました。</p>
+    <p>12月18日の未明に91%還元だった本が、同じ日の朝にはこう変わっていました。</p>
     <ul class="example-list">
-      <li><span class="ex-title">「人生大逆転のヒントは「お札の中の人」に訊け」</span><span class="ex-change">昨日 約90% <span aria-hidden="true">→</span> 今朝 <b>1%</b>（18pt）</span></li>
-      <li><span class="ex-title">「伝える準備」</span><span class="ex-change">昨日 93% <span aria-hidden="true">→</span> 今朝 <b>52%</b>（729pt）</span></li>
+      <li><span class="ex-title">「ぜんぶ、すてれば」</span><span class="ex-change">12/18 1:37 91%（1,446pt） <span aria-hidden="true">→</span> 12/18 9:00 <b>3%</b>（42pt）</span></li>
+      <li><span class="ex-title">「Unlimited（アンリミテッド）制限しない生き方」</span><span class="ex-change">12/16時点 99.7% <span aria-hidden="true">→</span> 12/18朝 <b>1%</b>（5pt）</span></li>
     </ul>
-    <p>同じ本でも、一日でここまで変わります。今日の15冊リストも、明日の朝には変わっている可能性があります。<strong>「見たときが買い時」</strong>と思って、買う直前に必ず数字を確認してください。</p>
+    <p>同じ本でも、半日でここまで変わります。今日の%%NUM_BOOKS%%冊リストも、明日の朝には変わっている可能性があります。<strong>「見たときが買い時」</strong>と思って、買う直前に必ず数字を確認してください。</p>
   </section>
 
   <section class="section" id="not-all" aria-labelledby="not-all-h">
@@ -269,7 +270,7 @@
       <li><strong>エントリーが先。</strong>エントリー前の購入は冊数に入りません。</li>
       <li><strong>週をまたぐと冊数はゼロに戻ります。</strong>%%WEEK%%は%%DEADLINE_LABEL%%までです。</li>
       <li>1冊ずつ買っても大丈夫。同じ週の合計冊数で判定されます。</li>
-      <li>「獲得予定ポイント」は買う直前に必ず見る。90%を切っていたら予備の本へ。</li>
+      <li>「獲得予定ポイント」は買う直前に必ず見る。85%を切っていたら予備の本へ。</li>
       <li>商品ページの「期間限定キャンペーン」は、1冊1冊確認する。</li>
       <li>ポイントは期間限定。有効期限は付与された月の翌月末までです。</li>
       <li>対象本を返品すると、まとめ買い分は無効になります。</li>
@@ -307,11 +308,11 @@
       <h2 id="summary-h">まとめ</h2>
     </div>
     <ul class="caution-list">
-      <li><strong>合計（%%NUM_BOOKS%%冊の場合）：</strong>支払%%TOTAL_PRICE%%円 → 本ごとのポイント%%TOTAL_POINTS%%pt＋上乗せ%%BONUS_RATE%%%の%%BONUS%%pt＝合計%%TOTAL_RETURN%%pt（実質+%%NET%%pt）</li>
+      <li><strong>合計（%%NUM_BOOKS%%冊の場合）：</strong>支払%%TOTAL_PRICE%%円 → 本ごとのポイント%%TOTAL_POINTS%%pt＋上乗せ%%BONUS_RATE%%%の%%BONUS%%pt＝合計%%TOTAL_RETURN%%pt（差し引き+%%NET%%pt）</li>
       <li>12冊でも15%の段なので、読まない本を無理に足さなくて大丈夫です</li>
       <li>ポイントは期間限定。有効期限は付与された月の翌月末までです</li>
     </ul>
-    <p>キャンペーンは2027年1月14日まで続き、毎週金曜に冊数がリセットされて新しい週が始まります。今週に間に合わなくても、第2週以降に同じように狙えます。まずはキャンペーン会場を開いてエントリー状況を確認して、気になる本の「獲得予定ポイント」をのぞいてみてください。</p>
+    <p>キャンペーンは2027年1月14日まで続き、毎週金曜に冊数がリセットされて新しい週が始まります。今週に間に合わなくても、第3週以降に同じように狙えます。まずはキャンペーン会場を開いてエントリー状況を確認して、気になる本の「獲得予定ポイント」をのぞいてみてください。</p>
     <a class="btn btn-amazon btn-venue" href="%%VENUE_URL%%" target="_blank" rel="nofollow sponsored noopener">キャンペーン会場をひらく</a>
   </section>
 

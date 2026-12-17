@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "associate_tag": "bohemian0c-22",
   "site_name": "時短買い物ラボ",
   "contact_email": "ono.muse.bon@gmail.com",
   "campaign": {
     "name": "Kindle本 冬の読書応援まとめ買いキャンペーン",
-    "week_label": "第1週",
-    "deadline_label": "12月17日（木）23:59",
+    "week_label": "第2週",
+    "deadline_label": "12月24日（木）23:59",
     "period_label": "2026年12月11日(金)0:00〜2027年1月14日(木)23:59",
     "week_rule": "金曜0:00〜木曜23:59の1週間ごと・全5回",
     "tier_rule": "同じ週に4〜7冊で5%、8〜11冊で10%、12〜15冊で15%",
@@ -14,6 +14,25 @@
     "award_timing": "1冊ごとのポイントは購入ごと、15%の上乗せ分は週が終わってから",
     "venue_url": "https://www.amazon.co.jp/amz-books/hko-multibuy?campaignType=Multibuy"
   },
-  "books": [],
-  "spares": []
+  "books": [
+    { "asin": "B0CNGKM8D4", "title": "伊集院月丸の残念な霊能稼業（10） (Nemuki+コミックス)", "price": 970, "points": 871 },
+    { "asin": "B0BNVL8SDH", "title": "伊集院月丸の残念な霊能稼業（9） (Nemuki+コミックス)", "price": 841, "points": 742 },
+    { "asin": "B09NPR2VF3", "title": "伊集院月丸の残念な霊能稼業（8） (Nemuki+コミックス)", "price": 819, "points": 720 },
+    { "asin": "B07QTGVXJY", "title": "伊集院月丸の残念な霊能稼業（6） (Nemuki+コミックス)", "price": 803, "points": 704 },
+    { "asin": "B07G5463PH", "title": "伊集院月丸の残念な霊能稼業（5） (Nemuki+コミックス)", "price": 803, "points": 704 },
+    { "asin": "B00AQ9HDOQ", "title": "HEAT－灼熱－（１） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HDPU", "title": "HEAT－灼熱－（２） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HDQE", "title": "HEAT－灼熱－（３） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HDQY", "title": "HEAT－灼熱－（４） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HE4A", "title": "HEAT－灼熱－（５） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HE6I", "title": "HEAT－灼熱－（６） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HED6", "title": "HEAT－灼熱－（７） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HEQ8", "title": "HEAT－灼熱－（８） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HECM", "title": "HEAT－灼熱－（９） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
+    { "asin": "B00AQ9HECW", "title": "HEAT－灼熱－（１０） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 }
+  ],
+  "spares": [
+    { "asin": "B08NPSW4JD", "title": "伊集院月丸の残念な霊能稼業（7） (Nemuki+コミックス)", "price": 787, "points": 688, "flag": "87%還元" },
+    { "asin": "B01LSG2L06", "title": "伊集院月丸の残念な霊能稼業（3） (Nemuki+コミックス)", "price": 770, "points": 671, "flag": "87%還元" }
+  ]
 }
