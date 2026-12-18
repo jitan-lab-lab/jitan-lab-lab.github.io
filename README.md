@@ -10,7 +10,7 @@ GitHub Pages で公開する静的ページです。
 
 | パス | 役割 |
 |---|---|
-| `data/books.json` | **唯一のデータ源**。更新日・キャンペーン情報・15冊・予備7冊・アソシエイトタグ |
+| `data/books.json` | **唯一のデータ源**。更新日・キャンペーン情報・15冊・予備6冊・アソシエイトタグ・`addons`（Kindle+／Kindle端末の導線） |
 | `scripts/template.html` | HTML テンプレート（`%%TOKEN%%` をビルド時に置換） |
 | `scripts/build.py` | `data/books.json` + テンプレートから HTML を生成 |
 | `index.html` | 生成物（トップページ）。編集しない |
@@ -41,6 +41,7 @@ GitHub Pages で公開する静的ページです。
 - 上から順に買ったときのカード払い目安・最後に残るポイント
 - 上から12冊を選んだ場合の数字
 - 各冊の還元率（1冊ごとのポイント ÷ 価格）
+- `addons` の「Kindle+・Kindle端末」セクション（`#more-reading`）のHTML。`addons` は2時間ごとの自動更新では書き換えず、**消さずに残す**（消えていると `build.py` がエラーで止まる）
 
 ## チェックリストの保存キー
 
@@ -72,7 +73,27 @@ GitHub Pages で公開する静的ページです。
   "spares": [
     { "asin": "B00UV3TNTA", "title": "…", "price": 1485, "points": 1357 },
     { "asin": "B0CWJ3TT4G", "title": "柔軟なリーダーシップ FLEX", "price": 2277, "points": 2117, "flag": "対象バッジ要確認" }
-  ]
+  ],
+  "addons": {
+    "kindle_plus": {
+      "name": "Kindle+（旧Kindle Unlimited）",
+      "heading": "まずは無料で試したい人向け：Kindle+（旧Kindle Unlimited）",
+      "price": 980,
+      "trial": "初回30日間無料体験（終了後は月額980円で自動更新）",
+      "description": "月額980円（税込）で対象の本・マンガ・雑誌が読み放題、同時20冊まで。",
+      "points": ["…"],
+      "url": "https://www.amazon.co.jp/kindleunlimited/",
+      "button": "Kindle+をAmazonで見る"
+    },
+    "devices": {
+      "heading": "スマホだと目が疲れる…という人向け：Kindle端末",
+      "intro": "…",
+      "note": "価格・ポイントは2026年12月18日時点…",
+      "items": [
+        { "name": "Kindle 16GB", "asin": "B0G4SL3W21", "price": 29980, "points": 300, "note": "6インチ・シリーズ最軽量" }
+      ]
+    }
+  }
 }
 ```
 

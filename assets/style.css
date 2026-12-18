@@ -1053,6 +1053,100 @@ button { font-family: inherit; }
 .fit-bad { border-color: #fed7aa; background: #fffaf3; }
 .fit-bad h3 { color: #9a3412; }
 
+/* ---------- addons (Kindle+ / Kindle devices) ---------- */
+.addon-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+.addon-card {
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid var(--teal-line);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+.addon-card h3, .addon-block h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 800;
+  color: var(--ink);
+}
+.addon-desc { margin: 0 0 8px; font-size: 13.5px; line-height: 1.8; }
+.addon-desc strong { color: var(--main-dark); }
+.addon-points {
+  margin: 0 0 12px;
+  padding: 0 0 0 1.15em;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.addon-points li { margin: 4px 0; }
+.addon-btn { display: flex; width: 100%; }
+.addon-block {
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+.addon-block p { font-size: 13.5px; line-height: 1.8; }
+.addon-table-wrap { margin: 8px 0 4px; -webkit-overflow-scrolling: touch; }
+.addon-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+.addon-table th, .addon-table td {
+  padding: 8px 6px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #eef2f7;
+}
+.addon-table thead th {
+  background: #f1f5f9;
+  font-size: 11.5px;
+  color: var(--muted);
+  font-weight: 800;
+  white-space: nowrap;
+}
+.addon-table tbody th { font-weight: 800; color: var(--ink); }
+.addon-price, .addon-points {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--ink);
+}
+.addon-points span { font-weight: 500; color: var(--muted); }
+.addon-note { color: var(--body); }
+.addon-link { white-space: nowrap; }
+.addon-link .btn-amazon-sm { min-height: 38px; padding: 6px 10px; font-size: 12.5px; }
+@media (max-width: 599px) {
+  .addon-table thead { display: none; }
+  .addon-table, .addon-table tbody, .addon-table tr, .addon-table th, .addon-table td { display: block; width: 100%; }
+  .addon-table tr {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 8px 10px;
+    margin: 0 0 8px;
+    background: #fbfefd;
+  }
+  .addon-table tbody th { font-size: 13.5px; border: 0; padding: 0 0 2px; }
+  .addon-table td { border: 0; padding: 2px 0; display: flex; gap: 8px; }
+  .addon-table td::before {
+    content: attr(data-label);
+    flex: 0 0 5.5em;
+    color: var(--muted);
+    font-size: 11.5px;
+    font-weight: 800;
+  }
+  .addon-table td.addon-link::before { content: none; }
+  .addon-table td.addon-link { margin-top: 4px; }
+  .addon-table td.addon-link .btn-amazon-sm { width: 100%; }
+}
+
 /* ---------- footer ---------- */
 .site-footer {
   margin-top: 36px;

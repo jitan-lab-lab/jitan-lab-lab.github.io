@@ -130,6 +130,79 @@ def spare_html(i: int, b: dict, tag: str) -> str:
       </li>"""
 
 
+def addon_url(url: str, tag: str) -> str:
+    if "tag=" in url:
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}tag={tag}"
+
+
+def device_row_html(d: dict, tag: str) -> str:
+    asin = esc(d["asin"])
+    name = esc(d["name"])
+    url = esc(AMAZON_DP.format(asin=asin, tag=tag))
+    price = int(d["price"])
+    points = int(d["points"])
+    return f"""            <tr>
+              <th scope="row">{name}</th>
+              <td class="addon-price" data-label="価格">{yen(price)}円</td>
+              <td class="addon-points" data-label="ポイント">{yen(points)}pt<span>（{pct(price, points)}）</span></td>
+              <td class="addon-note" data-label="ひとこと">{esc(d['note'])}</td>
+              <td class="addon-link"><a class="btn-amazon-sm" href="{url}" target="_blank" rel="nofollow sponsored noopener" aria-label="「{name}」をAmazonで見る">Amazonで見る</a></td>
+            </tr>"""
+
+
+def addons_html(data: dict, tag: str) -> str:
+    """まとめセクションの直後に置く「Kindle+・Kindle端末」枠を生成する。
+
+    2時間ごとの自動更新は books.json の updated_at / campaign / books / spares を
+    書き換える。addons はここでは触らない。もし addons が消えていたら止まる。
+    """
+    addons = data.get("addons")
+    if not addons:
+        raise SystemExit(
+            "books.json に addons がありません（Kindle+・Kindle端末の枠は addons から生成します。消さずに残してください）"
+        )
+    kp = addons["kindle_plus"]
+    dv = addons["devices"]
+    kp_url = esc(addon_url(kp["url"], tag))
+    kp_points = "".join(f"\n            <li>{esc(p)}</li>" for p in kp.get("points", []))
+    device_rows = "\n".join(device_row_html(d, tag) for d in dv["items"])
+    return f"""  <section class="section" id="more-reading" aria-labelledby="more-reading-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📖</span>
+      <h2 id="more-reading-h">もっと読むなら：Kindle+とKindle端末</h2>
+    </div>
+    <p class="sec-lead">まとめ買いのついでにどうぞ。まずは無料で試したい人向けの読み放題と、手元に置いた本を快適に読むための専用端末を紹介します。</p>
+
+    <div class="addon-grid">
+      <article class="addon-card" id="addon-kindle-plus">
+        <h3>{esc(kp['heading'])}</h3>
+        <p class="addon-desc">{esc(kp['description'])}<br><strong>{esc(kp['trial'])}</strong></p>
+        <ul class="addon-points">{kp_points}
+        </ul>
+        <a class="btn btn-amazon addon-btn" href="{kp_url}" target="_blank" rel="nofollow sponsored noopener">{esc(kp.get('button', 'Amazonで見る'))}</a>
+      </article>
+    </div>
+
+    <div class="addon-block" id="addon-devices">
+      <h3>{esc(dv['heading'])}</h3>
+      <p>{esc(dv['intro'])}</p>
+      <div class="addon-table-wrap">
+        <table class="addon-table">
+          <thead>
+            <tr><th scope="col">機種</th><th scope="col">価格</th><th scope="col">ポイント</th><th scope="col">ひとこと</th><th scope="col"><span class="sr-only">Amazonリンク</span></th></tr>
+          </thead>
+          <tbody>
+{device_rows}
+          </tbody>
+        </table>
+      </div>
+      <p class="fineprint">※{esc(dv['note'])}</p>
+    </div>
+  </section>"""
+
+
 def pay_row_html(row: dict) -> str:
     b = row["book"]
     card = row["card"]
@@ -249,6 +322,7 @@ def build() -> None:
         "TWELVE_RETURN": yen(r12),
         "TWELVE_NET": yen(net12_round),
         "CONTACT_EMAIL": esc(contact_email),
+        "ADDONS_HTML": addons_html(data, tag),
     }
 
     for out_path, asset_prefix, home in OUTPUTS:

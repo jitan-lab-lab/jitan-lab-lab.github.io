@@ -38,5 +38,34 @@
     { "asin": "B06XDK9YH2", "title": "腕時計 キャリバー名作選", "price": 2037, "points": 1739, "flag": "85%還元" },
     { "asin": "B00TTQ7H8Y", "title": "ガールズ＆パンツァー絵コンテ集 Ｖｏｌ．２", "price": 2037, "points": 1739, "flag": "85%還元" },
     { "asin": "B07FKF987D", "title": "マンガでわかる 9割の人が気がつかない保険のヒミツ", "price": 2010, "points": 1712, "flag": "85%還元" }
-  ]
+  ],
+  "addons": {
+    "kindle_plus": {
+      "name": "Kindle+（旧Kindle Unlimited）",
+      "heading": "まずは無料で試したい人向け：Kindle+（旧Kindle Unlimited）",
+      "price": 980,
+      "trial": "初回30日間無料体験（終了後は月額980円で自動更新）",
+      "description": "月額980円（税込）で対象の本・マンガ・雑誌が読み放題、同時20冊まで。",
+      "points": [
+        "2026年10月22日に「Kindle Unlimited」から名称変更（料金・内容はそのまま）",
+        "登録ページには、アカウントによって「あなたへの特別プラン」の案内が出ることもあります（内容は人によって変わります）",
+        "まとめ買いの冊数には、Kindle+で借りた本は数えられません（購入が対象です）"
+      ],
+      "url": "https://www.amazon.co.jp/kindleunlimited/",
+      "button": "Kindle+をAmazonで見る"
+    },
+    "devices": {
+      "heading": "スマホだと目が疲れる…という人向け：Kindle端末",
+      "intro": "読書に特化した専用端末。通知に邪魔されず、目にもやさしく読めます。2026年10月にラインナップが刷新された読書向けの6機種です。",
+      "note": "価格・ポイントは2026年12月18日時点のAmazon.co.jpでの表示です（通常ポイント1%）。在庫・お届け日は各商品ページで確認してください。",
+      "items": [
+        { "name": "Kindle 16GB", "asin": "B0G4SL3W21", "price": 29980, "points": 300, "note": "6インチ・シリーズ最軽量" },
+        { "name": "Kindle 32GB", "asin": "B0FZDDVH3G", "price": 33980, "points": 340, "note": "32GB・アルミ背面" },
+        { "name": "Kindle Paperwhite 16GB", "asin": "B0GV5VHTL6", "price": 39980, "points": 400, "note": "7インチ・防水・最大12週間" },
+        { "name": "Kindle Paperwhite シグニチャーエディション 32GB", "asin": "B0GV61RZK8", "price": 44980, "points": 450, "note": "明るさ自動調整" },
+        { "name": "Kindle Colorsoft 16GB", "asin": "B0GV62167S", "price": 51980, "points": 520, "note": "7インチカラー・防水・最大8週間" },
+        { "name": "Kindle Colorsoft シグニチャーエディション 32GB", "asin": "B0GV5TKK75", "price": 56980, "points": 570, "note": "32GBカラー" }
+      ]
+    }
+  }
 }
