@@ -263,12 +263,12 @@ def build() -> None:
     if n == 0:
         title = f"Kindleまとめ買い 黒字チェックリスト｜高還元セール終了・次回待機中（{updated_label}更新）｜{site_name}"
         desc = (
-            "Kindle本まとめ買いキャンペーン第1週の高還元（90%以上）対象本は終了しました。"
-            "第2週（12/18 0:00〜）の対象本が出次第リストを更新します。"
+            "Kindle本まとめ買いキャンペーン第2週の高還元（85%以上）対象本は終了しました。"
+            "新しい対象本が出次第リストを更新します。"
         )
         status_banner = """  <section class="pr-note" style="background:#fff7ed;border:2px solid #ea580c;color:#9a3412;padding:16px;border-radius:12px;margin:16px 0;" role="alert">
-    <p style="margin:0 0 8px;font-weight:700;font-size:1.05em;">⚠️ 第1週の高還元対象本（90%以上）は終了しました</p>
-    <p style="margin:0;line-height:1.6;">2026年12月17日現在、これまで掲載していた91〜100%還元の対象本はすべて通常還元（1%）へ終了したため、誤購入を防ぐ目的でリストを一旦非公開にしています。<br>第2週（<strong>2026年12月18日 0:00〜</strong>）で対象となる高還元本が出次第、リストを更新します。</p>
+    <p style="margin:0 0 8px;font-weight:700;font-size:1.05em;">⚠️ 第2週の高還元対象本（85%以上）は終了しました</p>
+    <p style="margin:0;line-height:1.6;">2026年12月19日現在、掲載していた15冊はすべて還元率が50%以下に下がり（伊集院月丸シリーズは50%、その他は1〜9%）、予備の6冊も通常還元（1%）に終了したため、誤購入を防ぐ目的でリストを一旦非公開にしています。<br>第2週（<strong>2026年12月24日 23:59まで</strong>）中に高還元本が出次第、リストを更新します。</p>
   </section>"""
     else:
         title = (
@@ -285,7 +285,7 @@ def build() -> None:
 
     book_items = "\n".join(
         book_html(row, tag, is_next=(i == 0)) for i, row in enumerate(rows)
-    ) if rows else '<li class="book" style="padding:16px;">現在、90%以上還元の対象本がないためリストを停止しています（12/18〜第2週で再開予定）。</li>'
+    ) if rows else '<li class="book" style="padding:16px;">現在、85%以上還元の対象本がないためリストを停止しています（第2週：12/24 23:59まで）。</li>'
     spare_items = "\n".join(
         spare_html(i, b, tag) for i, b in enumerate(spares, 1)
     ) if spares else '<li class="spare" style="padding:12px;">現在、条件を満たす予備本はありません。</li>'
