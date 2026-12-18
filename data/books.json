@@ -15,24 +15,26 @@
     "venue_url": "https://www.amazon.co.jp/amz-books/hko-multibuy?campaignType=Multibuy"
   },
   "books": [
+    { "asin": "B07HBSBJL8", "title": "転職必勝バイブル 採用される履歴書・職務経歴書の書き方&面接突破法", "price": 2653, "points": 2355 },
+    { "asin": "B07DQJQ41J", "title": "ビジネスパーソンのための 折れないメンタルのつくり方", "price": 1386, "points": 1266 },
     { "asin": "B0CNGKM8D4", "title": "伊集院月丸の残念な霊能稼業（10） (Nemuki+コミックス)", "price": 970, "points": 871 },
     { "asin": "B0BNVL8SDH", "title": "伊集院月丸の残念な霊能稼業（9） (Nemuki+コミックス)", "price": 841, "points": 742 },
     { "asin": "B09NPR2VF3", "title": "伊集院月丸の残念な霊能稼業（8） (Nemuki+コミックス)", "price": 819, "points": 720 },
     { "asin": "B07QTGVXJY", "title": "伊集院月丸の残念な霊能稼業（6） (Nemuki+コミックス)", "price": 803, "points": 704 },
     { "asin": "B07G5463PH", "title": "伊集院月丸の残念な霊能稼業（5） (Nemuki+コミックス)", "price": 803, "points": 704 },
+    { "asin": "B08NPSW4JD", "title": "伊集院月丸の残念な霊能稼業（7） (Nemuki+コミックス)", "price": 787, "points": 688 },
+    { "asin": "B01LSG2L06", "title": "伊集院月丸の残念な霊能稼業（3） (Nemuki+コミックス)", "price": 770, "points": 671 },
     { "asin": "B00AQ9HDOQ", "title": "HEAT－灼熱－（１） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
     { "asin": "B00AQ9HDPU", "title": "HEAT－灼熱－（２） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
     { "asin": "B00AQ9HDQE", "title": "HEAT－灼熱－（３） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
     { "asin": "B00AQ9HDQY", "title": "HEAT－灼熱－（４） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
-    { "asin": "B00AQ9HE4A", "title": "HEAT－灼熱－（５） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
-    { "asin": "B00AQ9HE6I", "title": "HEAT－灼熱－（６） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
     { "asin": "B00AQ9HED6", "title": "HEAT－灼熱－（７） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
-    { "asin": "B00AQ9HEQ8", "title": "HEAT－灼熱－（８） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
-    { "asin": "B00AQ9HECM", "title": "HEAT－灼熱－（９） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 },
     { "asin": "B00AQ9HECW", "title": "HEAT－灼熱－（１０） ＨＥＡＴ (ビッグコミックス)", "price": 759, "points": 660 }
   ],
   "spares": [
-    { "asin": "B08NPSW4JD", "title": "伊集院月丸の残念な霊能稼業（7） (Nemuki+コミックス)", "price": 787, "points": 688, "flag": "87%還元" },
-    { "asin": "B01LSG2L06", "title": "伊集院月丸の残念な霊能稼業（3） (Nemuki+コミックス)", "price": 770, "points": 671, "flag": "87%還元" }
+    { "asin": "B00KRRU16Y", "title": "不機嫌なモノノケ庵 1巻 (デジタル版ガンガンコミックスONLINE)", "price": 770, "points": 670, "flag": "87%還元" },
+    { "asin": "B00NANDLGY", "title": "不機嫌なモノノケ庵 2巻 (デジタル版ガンガンコミックスONLINE)", "price": 770, "points": 670, "flag": "87%還元" },
+    { "asin": "B0FKGVHJ14", "title": "ダブルノート ～はじっこな私とズルい彼～（２） (GANMA!)", "price": 770, "points": 661, "flag": "86%還元" },
+    { "asin": "B06XDK9YH2", "title": "腕時計 キャリバー名作選", "price": 2037, "points": 1739, "flag": "85%還元" }
   ]
 }
