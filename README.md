@@ -82,7 +82,7 @@ GitHub Pages で公開する静的ページです。
       "trial": "初回30日間無料体験（終了後は月額980円で自動更新）",
       "description": "月額980円（税込）で対象の本・マンガ・雑誌が読み放題、同時20冊まで。",
       "points": ["…"],
-      "url": "https://www.amazon.co.jp/kindleunlimited/",
+      "url": "https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=bohemian0c-22",
       "button": "Kindle+をAmazonで見る"
     },
     "devices": {
