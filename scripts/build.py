@@ -367,12 +367,20 @@ def build() -> None:
         hero_title = 'Kindleまとめ買い<br><span class="hero-em">黒字チェックリスト</span>'
         hero_net = f'<p class="hero-net"><span>差し引き</span><b>実質 +{yen(net)}pt</b></p>'
         hero_sub = f'<p class="hero-sub">手持ち<strong>0pt</strong>でもカード払い<strong>約{yen(card_total)}円</strong>で回せます</p>'
-        checklist_note = (
-            "※第2週は、高還元が残っているのが<strong>マンガの続き巻</strong>中心でした（小説・実用書の90%台は12/16でほぼ終了）。"
-            "そのぶんプラス幅は小さめです。読む予定のない巻まで無理にそろえる必要はありません。"
-        )
+        if mode == "empty":
+            checklist_note = (
+                "※第2週は、高還元が残っているのが<strong>マンガの続き巻</strong>中心でした（小説・実用書の90%台は12/16でほぼ終了）。"
+                "そのぶんプラス幅は小さめです。読む予定のない巻まで無理にそろえる必要はありません。"
+            )
+            why_intro = f"{esc(updated_label)}時点で還元率が87〜90%の本を集めると、{n}冊でこうなります。"
+        else:
+            checklist_note = (
+                f"※{esc(updated_label)}時点の実測では、掲載{n}冊の還元率は{esc(rate_summary)}。"
+                f"{n}冊の上乗せ{rate}%を入れると還元率は{return_pct_label}、差し引きで+{yen(net)}ptになります。"
+                "読む予定のない巻まで無理にそろえる必要はありません。"
+            )
+            why_intro = f"{esc(updated_label)}時点で還元が残っていた本（{esc(rate_summary)}）を集めると、{n}冊でこうなります。"
         why_h = "なぜ黒字になるの？ 数字で見てみます"
-        why_intro = f"{esc(updated_label)}時点で還元率が87〜90%の本を集めると、{n}冊でこうなります。"
         breakdown_net = f'<div class="breakdown-row breakdown-net"><span>差し引き</span><b>+{yen(net)}pt</b></div>'
         why_outro = (
             f"<p>支払った{yen(total_price)}円に対して{yen(total_return)}ptが戻る計算なので、差し引きで<strong>{yen(net)}pt分のプラス</strong>です。"
@@ -383,7 +391,7 @@ def build() -> None:
         )
         summary_head = f"合計（{n}冊の場合）"
         summary_net = f"差し引き+{yen(net)}pt"
-        check_rate = "85%"
+        check_rate = f"{min(rate_counts) if rate_counts else 85}%"
     elif mode == "almost_free":
         hero_title = '現在はこれで、<br><span class="hero-em">ほぼタダで本が積める！</span>'
         hero_net = f'<p class="hero-net"><span>ほぼタダ</span><b>実質負担 {yen(burden)}円</b></p>'

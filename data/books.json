@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "associate_tag": "bohemian0c-22",
   "site_name": "時短買い物ラボ",
   "contact_email": "ono.muse.bon@gmail.com",
@@ -22,22 +22,34 @@
       "points": 1446
     },
     {
-      "asin": "B01N56VE94",
-      "title": "お金オンチの私が株式投資を楽しめるようになった理由",
-      "price": 1812,
-      "points": 1514
+      "asin": "B07J9LNXSM",
+      "title": "ＺＩＮＧＮＩＺＥ（１）【電子限定特典ペーパー付き】 (RYU COMICS)",
+      "price": 660,
+      "points": 583
     },
     {
-      "asin": "B0DP92LH9H",
-      "title": "お嬢さんの契約カレシ。 (ラワーレコミックス) 1",
-      "price": 776,
-      "points": 654
+      "asin": "B07QKSTVBQ",
+      "title": "ＺＩＮＧＮＩＺＥ（２）【特典ペーパー付き】 (RYU COMICS)",
+      "price": 660,
+      "points": 583
     },
     {
-      "asin": "B0DP9425PV",
-      "title": "わたしをあなたで甘くして(ラワーレコミックス)1",
-      "price": 776,
-      "points": 654
+      "asin": "B0G6XLQ3J8",
+      "title": "多数欠 -WORLD FREEZE-（１） (GANMA!)",
+      "price": 847,
+      "points": 738
+    },
+    {
+      "asin": "B0GHZLPW1T",
+      "title": "多数欠 -WORLD FREEZE-（２） (GANMA!)",
+      "price": 770,
+      "points": 661
+    },
+    {
+      "asin": "B0DYS2H8PH",
+      "title": "せっかく令嬢に憑依したのにすでにやらかした後でした！【単行本版】 3巻 (booklistaSTUDIO)",
+      "price": 715,
+      "points": 605
     },
     {
       "asin": "B0D89WT4F1",
@@ -46,34 +58,10 @@
       "points": 654
     },
     {
-      "asin": "B00UXB2WG6",
-      "title": "小塚崇彦写真集 TAKAHIKO",
-      "price": 1781,
-      "points": 1483
-    },
-    {
-      "asin": "B09XB32CLC",
-      "title": "RIKACO LIFE ～力を抜いて、自分らしく～大人のシンプル＆ポジティブな暮らし方 (美人力PLUS)",
-      "price": 1760,
-      "points": 1462
-    },
-    {
-      "asin": "B007VAGP1K",
-      "title": "「最後の特攻隊」の真相 消された偵察機「彩雲」",
-      "price": 1728,
-      "points": 1430
-    },
-    {
-      "asin": "B0D31GGD22",
-      "title": "友だち以上恋人未満の魔法使いたち～竜王陛下もカースト上位女子も私の人生の邪魔はしないでください！～ （サーガフォレスト）１",
-      "price": 715,
-      "points": 593
-    },
-    {
-      "asin": "B01DIHB94W",
-      "title": "ヤマノススメ 11 (アース・スターコミックス)",
-      "price": 647,
-      "points": 538
+      "asin": "B01F1S1RS4",
+      "title": "覆面系ノイズ 8 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495
     },
     {
       "asin": "B0953J53W6",
@@ -82,53 +70,58 @@
       "points": 495
     },
     {
-      "asin": "B08T9T91N4",
-      "title": "執事・黒星は傅かない【電子限定おまけ付き】 5 (花とゆめコミックス)",
+      "asin": "B08FWYJS97",
+      "title": "執事・黒星は傅かない【電子限定おまけ付き】 4 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495
+    },
+    {
+      "asin": "B07YW7YM5C",
+      "title": "結婚×レンアイ。 6 (白泉社レディース・コミックス)",
+      "price": 594,
+      "points": 495
+    },
+    {
+      "asin": "B00DMU86UG",
+      "title": "東京クレイジーパラダイス 18 (花とゆめコミックス)",
       "price": 594,
       "points": 495
     }
   ],
   "spares": [
     {
-      "asin": "B08FWYJS97",
-      "title": "執事・黒星は傅かない【電子限定おまけ付き】 4 (花とゆめコミックス)",
+      "asin": "B00DMU6PA4",
+      "title": "東京クレイジーパラダイス 3 (花とゆめコミックス)",
       "price": 594,
       "points": 495,
       "flag": "83%還元"
     },
     {
-      "asin": "B07YW7YM5C",
-      "title": "結婚×レンアイ。 6 (白泉社レディース・コミックス)",
+      "asin": "B00DMU6Q9Y",
+      "title": "東京クレイジーパラダイス 15 (花とゆめコミックス)",
       "price": 594,
       "points": 495,
       "flag": "83%還元"
     },
     {
-      "asin": "B00V2S8FJC",
-      "title": "NGライフ 9 (花とゆめコミックス)",
+      "asin": "B07SB49H52",
+      "title": "シスターとヴァンパイア【電子限定おまけ付き】 7 (花とゆめコミックス)",
       "price": 594,
       "points": 495,
       "flag": "83%還元"
     },
     {
-      "asin": "B01A8HTPN2",
-      "title": "覆面系ノイズ 7 (花とゆめコミックス)",
-      "price": 594,
-      "points": 495,
+      "asin": "B01DIHB94W",
+      "title": "ヤマノススメ 11 (アース・スターコミックス)",
+      "price": 647,
+      "points": 538,
       "flag": "83%還元"
     },
     {
-      "asin": "B01F1S1RS4",
-      "title": "覆面系ノイズ 8 (花とゆめコミックス)",
-      "price": 594,
-      "points": 495,
-      "flag": "83%還元"
-    },
-    {
-      "asin": "B073GC56N8",
-      "title": "シスターとヴァンパイア 3 (花とゆめコミックス)",
-      "price": 594,
-      "points": 495,
+      "asin": "B0B63BHKBC",
+      "title": "青春ヘビーローテーション（１０） (フラワーコミックス)",
+      "price": 583,
+      "points": 484,
       "flag": "83%還元"
     }
   ],

@@ -10,7 +10,7 @@ GitHub Pages で公開する静的ページです。
 
 | パス | 役割 |
 |---|---|
-| `data/books.json` | **唯一のデータ源**。更新日・キャンペーン情報・掲載本（現在12冊）・予備本（現在6冊）・アソシエイトタグ・`addons`（Kindle+／Kindle端末の導線） |
+| `data/books.json` | **唯一のデータ源**。更新日・キャンペーン情報・掲載本（現在12冊）・予備本（現在5冊）・アソシエイトタグ・`addons`（Kindle+／Kindle端末の導線） |
 | `scripts/template.html` | HTML テンプレート（`%%TOKEN%%` をビルド時に置換） |
 | `scripts/build.py` | `data/books.json` + テンプレートから HTML を生成 |
 | `index.html` | 生成物（トップページ）。編集しない |
@@ -24,7 +24,7 @@ GitHub Pages で公開する静的ページです。
    - `updated_at` を `YYYY-MM-DD` で更新（ページの「最終更新」に反映）
    - `campaign` の `week_label` / `deadline_label` なども必要に応じて更新
    - `books` は **並び順がそのまま購入順**（上からカード払いが少なくなる順、最大15冊）
-   - `spares` は差し替え用（現在6冊）
+   - `spares` は差し替え用（現在5冊）
 2. ビルドする
    ```sh
    python3 scripts/build.py
