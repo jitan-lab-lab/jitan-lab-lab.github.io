@@ -14,8 +14,124 @@
     "award_timing": "1冊ごとのポイントは購入ごと、15%の上乗せ分は週が終わってから",
     "venue_url": "https://www.amazon.co.jp/amz-books/hko-multibuy?campaignType=Multibuy"
   },
-  "books": [],
-  "spares": [],
+  "books": [
+    {
+      "asin": "B08L4TRCJ8",
+      "title": "ポスト・コロナ時代 どこに住み、どう働くか",
+      "price": 1584,
+      "points": 1446
+    },
+    {
+      "asin": "B01N56VE94",
+      "title": "お金オンチの私が株式投資を楽しめるようになった理由",
+      "price": 1812,
+      "points": 1514
+    },
+    {
+      "asin": "B0DP92LH9H",
+      "title": "お嬢さんの契約カレシ。 (ラワーレコミックス) 1",
+      "price": 776,
+      "points": 654
+    },
+    {
+      "asin": "B0DP9425PV",
+      "title": "わたしをあなたで甘くして(ラワーレコミックス)1",
+      "price": 776,
+      "points": 654
+    },
+    {
+      "asin": "B0D89WT4F1",
+      "title": "キスからはじまる専属契約(ラワーレコミックス)",
+      "price": 776,
+      "points": 654
+    },
+    {
+      "asin": "B00UXB2WG6",
+      "title": "小塚崇彦写真集 TAKAHIKO",
+      "price": 1781,
+      "points": 1483
+    },
+    {
+      "asin": "B09XB32CLC",
+      "title": "RIKACO LIFE ～力を抜いて、自分らしく～大人のシンプル＆ポジティブな暮らし方 (美人力PLUS)",
+      "price": 1760,
+      "points": 1462
+    },
+    {
+      "asin": "B007VAGP1K",
+      "title": "「最後の特攻隊」の真相 消された偵察機「彩雲」",
+      "price": 1728,
+      "points": 1430
+    },
+    {
+      "asin": "B0D31GGD22",
+      "title": "友だち以上恋人未満の魔法使いたち～竜王陛下もカースト上位女子も私の人生の邪魔はしないでください！～ （サーガフォレスト）１",
+      "price": 715,
+      "points": 593
+    },
+    {
+      "asin": "B01DIHB94W",
+      "title": "ヤマノススメ 11 (アース・スターコミックス)",
+      "price": 647,
+      "points": 538
+    },
+    {
+      "asin": "B0953J53W6",
+      "title": "執事・黒星は傅かない【電子限定おまけ付き】 6 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495
+    },
+    {
+      "asin": "B08T9T91N4",
+      "title": "執事・黒星は傅かない【電子限定おまけ付き】 5 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495
+    }
+  ],
+  "spares": [
+    {
+      "asin": "B08FWYJS97",
+      "title": "執事・黒星は傅かない【電子限定おまけ付き】 4 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B07YW7YM5C",
+      "title": "結婚×レンアイ。 6 (白泉社レディース・コミックス)",
+      "price": 594,
+      "points": 495,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B00V2S8FJC",
+      "title": "NGライフ 9 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B01A8HTPN2",
+      "title": "覆面系ノイズ 7 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B01F1S1RS4",
+      "title": "覆面系ノイズ 8 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B073GC56N8",
+      "title": "シスターとヴァンパイア 3 (花とゆめコミックス)",
+      "price": 594,
+      "points": 495,
+      "flag": "83%還元"
+    }
+  ],
   "addons": {
     "kindle_plus": {
       "name": "Kindle+（旧Kindle Unlimited）",
@@ -36,12 +152,48 @@
       "intro": "読書に特化した専用端末。通知に邪魔されず、目にもやさしく読めます。2026年10月にラインナップが刷新された読書向けの6機種です。",
       "note": "価格・ポイントは2026年12月18日時点のAmazon.co.jpでの表示です（通常ポイント1%）。在庫・お届け日は各商品ページで確認してください。",
       "items": [
-        { "name": "Kindle 16GB", "asin": "B0G4SL3W21", "price": 29980, "points": 300, "note": "6インチ・シリーズ最軽量" },
-        { "name": "Kindle 32GB", "asin": "B0FZDDVH3G", "price": 33980, "points": 340, "note": "32GB・アルミ背面" },
-        { "name": "Kindle Paperwhite 16GB", "asin": "B0GV5VHTL6", "price": 39980, "points": 400, "note": "7インチ・防水・最大12週間" },
-        { "name": "Kindle Paperwhite シグニチャーエディション 32GB", "asin": "B0GV61RZK8", "price": 44980, "points": 450, "note": "明るさ自動調整" },
-        { "name": "Kindle Colorsoft 16GB", "asin": "B0GV62167S", "price": 51980, "points": 520, "note": "7インチカラー・防水・最大8週間" },
-        { "name": "Kindle Colorsoft シグニチャーエディション 32GB", "asin": "B0GV5TKK75", "price": 56980, "points": 570, "note": "32GBカラー" }
+        {
+          "name": "Kindle 16GB",
+          "asin": "B0G4SL3W21",
+          "price": 29980,
+          "points": 300,
+          "note": "6インチ・シリーズ最軽量"
+        },
+        {
+          "name": "Kindle 32GB",
+          "asin": "B0FZDDVH3G",
+          "price": 33980,
+          "points": 340,
+          "note": "32GB・アルミ背面"
+        },
+        {
+          "name": "Kindle Paperwhite 16GB",
+          "asin": "B0GV5VHTL6",
+          "price": 39980,
+          "points": 400,
+          "note": "7インチ・防水・最大12週間"
+        },
+        {
+          "name": "Kindle Paperwhite シグニチャーエディション 32GB",
+          "asin": "B0GV61RZK8",
+          "price": 44980,
+          "points": 450,
+          "note": "明るさ自動調整"
+        },
+        {
+          "name": "Kindle Colorsoft 16GB",
+          "asin": "B0GV62167S",
+          "price": 51980,
+          "points": 520,
+          "note": "7インチカラー・防水・最大8週間"
+        },
+        {
+          "name": "Kindle Colorsoft シグニチャーエディション 32GB",
+          "asin": "B0GV5TKK75",
+          "price": 56980,
+          "points": 570,
+          "note": "32GBカラー"
+        }
       ]
     }
   }
