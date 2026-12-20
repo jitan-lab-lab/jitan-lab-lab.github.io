@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "associate_tag": "bohemian0c-22",
   "site_name": "時短買い物ラボ",
   "contact_email": "ono.muse.bon@gmail.com",
@@ -22,18 +22,6 @@
       "points": 1446
     },
     {
-      "asin": "B07J9LNXSM",
-      "title": "ＺＩＮＧＮＩＺＥ（１）【電子限定特典ペーパー付き】 (RYU COMICS)",
-      "price": 660,
-      "points": 583
-    },
-    {
-      "asin": "B07QKSTVBQ",
-      "title": "ＺＩＮＧＮＩＺＥ（２）【特典ペーパー付き】 (RYU COMICS)",
-      "price": 660,
-      "points": 583
-    },
-    {
       "asin": "B0G6XLQ3J8",
       "title": "多数欠 -WORLD FREEZE-（１） (GANMA!)",
       "price": 847,
@@ -46,10 +34,22 @@
       "points": 661
     },
     {
-      "asin": "B0DYS2H8PH",
-      "title": "せっかく令嬢に憑依したのにすでにやらかした後でした！【単行本版】 3巻 (booklistaSTUDIO)",
+      "asin": "B0C9LGR4BC",
+      "title": "もののがたり 16 (ヤングジャンプコミックスDIGITAL)",
       "price": 715,
-      "points": 605
+      "points": 615
+    },
+    {
+      "asin": "B0BNL3WVPS",
+      "title": "もののがたり 15 (ヤングジャンプコミックスDIGITAL)",
+      "price": 715,
+      "points": 615
+    },
+    {
+      "asin": "B09KV25PYX",
+      "title": "もののがたり 13 (ヤングジャンプコミックスDIGITAL)",
+      "price": 638,
+      "points": 538
     },
     {
       "asin": "B08FWYJS97",
@@ -76,52 +76,52 @@
       "points": 495
     },
     {
+      "asin": "B08R6VMFN3",
+      "title": "もののがたり 12 (ヤングジャンプコミックスDIGITAL)",
+      "price": 594,
+      "points": 494
+    },
+    {
+      "asin": "B087CGCNZK",
+      "title": "もののがたり 11 (ヤングジャンプコミックスDIGITAL)",
+      "price": 594,
+      "points": 494
+    }
+  ],
+  "spares": [
+    {
       "asin": "B01DIHB94W",
       "title": "ヤマノススメ 11 (アース・スターコミックス)",
       "price": 647,
-      "points": 538
+      "points": 538,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B07WZC7J8P",
+      "title": "もののがたり 10 (ヤングジャンプコミックスDIGITAL)",
+      "price": 594,
+      "points": 494,
+      "flag": "83%還元"
+    },
+    {
+      "asin": "B07M5F6VB8",
+      "title": "もののがたり 9 (ヤングジャンプコミックスDIGITAL)",
+      "price": 594,
+      "points": 494,
+      "flag": "83%還元"
     },
     {
       "asin": "B0B63BHKBC",
       "title": "青春ヘビーローテーション（１０） (フラワーコミックス)",
       "price": 583,
-      "points": 484
-    }
-  ],
-  "spares": [
-    {
-      "asin": "B0714PG79J",
-      "title": "結婚×レンアイ。 3 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459,
-      "flag": "82%還元"
+      "points": 484,
+      "flag": "83%還元"
     },
     {
-      "asin": "B01AU78SK6",
-      "title": "オットに恋しちゃダメですか？ 4 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B01N3UQQYZ",
-      "title": "オットに恋しちゃダメですか？ 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B0723G88WJ",
-      "title": "オットに恋しちゃダメですか？ 6 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B0DFMJ9KN2",
-      "title": "支配少女くばるちゃん（２） (GANMA!)",
-      "price": 594,
-      "points": 485,
+      "asin": "B0FDKB7Y4F",
+      "title": "君に捧げる男前（３） (GANMA!)",
+      "price": 1186,
+      "points": 968,
       "flag": "82%還元"
     }
   ],
