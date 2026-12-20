@@ -34,18 +34,6 @@
       "points": 661
     },
     {
-      "asin": "B0C9LGR4BC",
-      "title": "もののがたり 16 (ヤングジャンプコミックスDIGITAL)",
-      "price": 715,
-      "points": 615
-    },
-    {
-      "asin": "B0BNL3WVPS",
-      "title": "もののがたり 15 (ヤングジャンプコミックスDIGITAL)",
-      "price": 715,
-      "points": 615
-    },
-    {
       "asin": "B00DMU6Q9Y",
       "title": "東京クレイジーパラダイス 15 (花とゆめコミックス)",
       "price": 594,
@@ -64,18 +52,6 @@
       "points": 495
     },
     {
-      "asin": "B087CGCNZK",
-      "title": "もののがたり 11 (ヤングジャンプコミックスDIGITAL)",
-      "price": 594,
-      "points": 494
-    },
-    {
-      "asin": "B07WZC7J8P",
-      "title": "もののがたり 10 (ヤングジャンプコミックスDIGITAL)",
-      "price": 594,
-      "points": 494
-    },
-    {
       "asin": "B01DIHB94W",
       "title": "ヤマノススメ 11 (アース・スターコミックス)",
       "price": 647,
@@ -86,33 +62,36 @@
       "title": "青春ヘビーローテーション（１０） (フラワーコミックス)",
       "price": 583,
       "points": 484
-    }
-  ],
-  "spares": [
-    {
-      "asin": "B0FDKB7Y4F",
-      "title": "君に捧げる男前（３） (GANMA!)",
-      "price": 1186,
-      "points": 968,
-      "flag": "82%還元"
     },
     {
       "asin": "B07D54R3DX",
       "title": "もののがたり 8 (ヤングジャンプコミックスDIGITAL)",
       "price": 565,
-      "points": 465,
-      "flag": "82%還元"
+      "points": 465
     },
     {
       "asin": "B0789MML24",
       "title": "もののがたり 7 (ヤングジャンプコミックスDIGITAL)",
       "price": 565,
-      "points": 465,
-      "flag": "82%還元"
+      "points": 465
     },
     {
       "asin": "B0714DP4WL",
       "title": "もののがたり 6 (ヤングジャンプコミックスDIGITAL)",
+      "price": 565,
+      "points": 465
+    },
+    {
+      "asin": "B01MTOWQJG",
+      "title": "もののがたり 5 (ヤングジャンプコミックスDIGITAL)",
+      "price": 565,
+      "points": 465
+    }
+  ],
+  "spares": [
+    {
+      "asin": "B01EJ7AF8G",
+      "title": "もののがたり 4 (ヤングジャンプコミックスDIGITAL)",
       "price": 565,
       "points": 465,
       "flag": "82%還元"
@@ -120,6 +99,27 @@
     {
       "asin": "B07H56V4W3",
       "title": "結婚×レンアイ。 5 (白泉社レディース・コミックス)",
+      "price": 558,
+      "points": 459,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B0714PG79J",
+      "title": "結婚×レンアイ。 3 (白泉社レディース・コミックス)",
+      "price": 558,
+      "points": 459,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B077X7439G",
+      "title": "結婚×レンアイ。 4 (白泉社レディース・コミックス)",
+      "price": 558,
+      "points": 459,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B01AU78SK6",
+      "title": "オットに恋しちゃダメですか？ 4 (白泉社レディース・コミックス)",
       "price": 558,
       "points": 459,
       "flag": "82%還元"
