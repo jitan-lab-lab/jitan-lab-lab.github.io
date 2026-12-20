@@ -46,18 +46,6 @@
       "points": 615
     },
     {
-      "asin": "B09KV25PYX",
-      "title": "もののがたり 13 (ヤングジャンプコミックスDIGITAL)",
-      "price": 638,
-      "points": 538
-    },
-    {
-      "asin": "B08FWYJS97",
-      "title": "執事・黒星は傅かない【電子限定おまけ付き】 4 (花とゆめコミックス)",
-      "price": 594,
-      "points": 495
-    },
-    {
       "asin": "B00DMU6Q9Y",
       "title": "東京クレイジーパラダイス 15 (花とゆめコミックス)",
       "price": 594,
@@ -76,52 +64,64 @@
       "points": 495
     },
     {
-      "asin": "B08R6VMFN3",
-      "title": "もののがたり 12 (ヤングジャンプコミックスDIGITAL)",
-      "price": 594,
-      "points": 494
-    },
-    {
       "asin": "B087CGCNZK",
       "title": "もののがたり 11 (ヤングジャンプコミックスDIGITAL)",
       "price": 594,
       "points": 494
-    }
-  ],
-  "spares": [
-    {
-      "asin": "B01DIHB94W",
-      "title": "ヤマノススメ 11 (アース・スターコミックス)",
-      "price": 647,
-      "points": 538,
-      "flag": "83%還元"
     },
     {
       "asin": "B07WZC7J8P",
       "title": "もののがたり 10 (ヤングジャンプコミックスDIGITAL)",
       "price": 594,
-      "points": 494,
-      "flag": "83%還元"
+      "points": 494
     },
     {
-      "asin": "B07M5F6VB8",
-      "title": "もののがたり 9 (ヤングジャンプコミックスDIGITAL)",
-      "price": 594,
-      "points": 494,
-      "flag": "83%還元"
+      "asin": "B01DIHB94W",
+      "title": "ヤマノススメ 11 (アース・スターコミックス)",
+      "price": 647,
+      "points": 538
     },
     {
       "asin": "B0B63BHKBC",
       "title": "青春ヘビーローテーション（１０） (フラワーコミックス)",
       "price": 583,
-      "points": 484,
-      "flag": "83%還元"
-    },
+      "points": 484
+    }
+  ],
+  "spares": [
     {
       "asin": "B0FDKB7Y4F",
       "title": "君に捧げる男前（３） (GANMA!)",
       "price": 1186,
       "points": 968,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B07D54R3DX",
+      "title": "もののがたり 8 (ヤングジャンプコミックスDIGITAL)",
+      "price": 565,
+      "points": 465,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B0789MML24",
+      "title": "もののがたり 7 (ヤングジャンプコミックスDIGITAL)",
+      "price": 565,
+      "points": 465,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B0714DP4WL",
+      "title": "もののがたり 6 (ヤングジャンプコミックスDIGITAL)",
+      "price": 565,
+      "points": 465,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B07H56V4W3",
+      "title": "結婚×レンアイ。 5 (白泉社レディース・コミックス)",
+      "price": 558,
+      "points": 459,
       "flag": "82%還元"
     }
   ],
