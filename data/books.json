@@ -22,32 +22,8 @@
       "points": 1446
     },
     {
-      "asin": "B0G6XLQ3J8",
-      "title": "多数欠 -WORLD FREEZE-（１） (GANMA!)",
-      "price": 847,
-      "points": 738
-    },
-    {
-      "asin": "B0GHZLPW1T",
-      "title": "多数欠 -WORLD FREEZE-（２） (GANMA!)",
-      "price": 770,
-      "points": 661
-    },
-    {
-      "asin": "B00DMU6Q9Y",
-      "title": "東京クレイジーパラダイス 15 (花とゆめコミックス)",
-      "price": 594,
-      "points": 495
-    },
-    {
       "asin": "B00DMU6PA4",
       "title": "東京クレイジーパラダイス 3 (花とゆめコミックス)",
-      "price": 594,
-      "points": 495
-    },
-    {
-      "asin": "B07SB49H52",
-      "title": "シスターとヴァンパイア【電子限定おまけ付き】 7 (花とゆめコミックス)",
       "price": 594,
       "points": 495
     },
@@ -64,20 +40,8 @@
       "points": 484
     },
     {
-      "asin": "B0789MML24",
-      "title": "もののがたり 7 (ヤングジャンプコミックスDIGITAL)",
-      "price": 565,
-      "points": 465
-    },
-    {
       "asin": "B07H56V4W3",
       "title": "結婚×レンアイ。 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B0714PG79J",
-      "title": "結婚×レンアイ。 3 (白泉社レディース・コミックス)",
       "price": 558,
       "points": 459
     },
@@ -86,42 +50,78 @@
       "title": "結婚×レンアイ。 4 (白泉社レディース・コミックス)",
       "price": 558,
       "points": 459
-    }
-  ],
-  "spares": [
+    },
     {
       "asin": "B01AU78SK6",
       "title": "オットに恋しちゃダメですか？ 4 (白泉社レディース・コミックス)",
       "price": 558,
-      "points": 459,
-      "flag": "82%還元"
+      "points": 459
     },
     {
       "asin": "B01N3UQQYZ",
       "title": "オットに恋しちゃダメですか？ 5 (白泉社レディース・コミックス)",
       "price": 558,
-      "points": 459,
-      "flag": "82%還元"
+      "points": 459
     },
     {
       "asin": "B0759JCS1C",
       "title": "イシャコイH -医者の恋わずらい hyper- 4 (白泉社レディース・コミックス)",
       "price": 558,
-      "points": 459,
-      "flag": "82%還元"
+      "points": 459
     },
     {
       "asin": "B0723G88WJ",
       "title": "オットに恋しちゃダメですか？ 6 (白泉社レディース・コミックス)",
       "price": 558,
-      "points": 459,
-      "flag": "82%還元"
+      "points": 459
     },
     {
       "asin": "B07B9RYLBQ",
       "title": "イシャコイH -医者の恋わずらい hyper- 5 (白泉社レディース・コミックス)",
       "price": 558,
-      "points": 459,
+      "points": 459
+    },
+    {
+      "asin": "B07GGGMP6V",
+      "title": "ふれるかおる【おまけ描き下ろし付き】 4 (Love Jossie)",
+      "price": 550,
+      "points": 451
+    }
+  ],
+  "spares": [
+    {
+      "asin": "B079SWGWFH",
+      "title": "急がばセフれ。【おまけ描き下ろし付き】 2 (Love Jossie)",
+      "price": 550,
+      "points": 451,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B0DFMJ9KN2",
+      "title": "支配少女くばるちゃん（２） (GANMA!)",
+      "price": 594,
+      "points": 485,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B01HXEXPDY",
+      "title": "幸せをつくる 未来脚本～毎日がときめく「引き寄せ」体験ストーリー～",
+      "price": 594,
+      "points": 485,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B07478S9TZ",
+      "title": "【2017年度版】中小企業診断士試験対策　コア・ロジック思考法で最速1発合格　2次筆記試験の必勝合格法！",
+      "price": 594,
+      "points": 485,
+      "flag": "82%還元"
+    },
+    {
+      "asin": "B06XRWYTHV",
+      "title": "どんなに忙しい人でも21秒で理想の身体を手に入れる新感覚エクササイズ",
+      "price": 594,
+      "points": 485,
       "flag": "82%還元"
     }
   ],
