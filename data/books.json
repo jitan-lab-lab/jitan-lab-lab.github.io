@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "associate_tag": "bohemian0c-22",
   "site_name": "時短買い物ラボ",
   "contact_email": "ono.muse.bon@gmail.com",
@@ -16,10 +16,10 @@
   },
   "books": [
     {
-      "asin": "B08L4TRCJ8",
-      "title": "ポスト・コロナ時代 どこに住み、どう働くか",
-      "price": 1584,
-      "points": 1446
+      "asin": "B0CGJ6K5R5",
+      "title": "のあ先輩はともだち。 1 (ヤングジャンプコミックスDIGITAL)",
+      "price": 814,
+      "points": 715
     },
     {
       "asin": "B0CQY1KDZ1",
@@ -28,101 +28,126 @@
       "points": 693
     },
     {
+      "asin": "B0D2NJD76Q",
+      "title": "のあ先輩はともだち。 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 792,
+      "points": 693
+    },
+    {
+      "asin": "B00C9DYZFC",
+      "title": "テラフォーマーズ 1 (ヤングジャンプコミックスDIGITAL)",
+      "price": 770,
+      "points": 670
+    },
+    {
+      "asin": "B00C9DYZ98",
+      "title": "テラフォーマーズ 2 (ヤングジャンプコミックスDIGITAL)",
+      "price": 770,
+      "points": 670
+    },
+    {
+      "asin": "B00C9DYZDE",
+      "title": "テラフォーマーズ 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 770,
+      "points": 670
+    },
+    {
+      "asin": "B00D3CGJQ6",
+      "title": "テラフォーマーズ 4 (ヤングジャンプコミックスDIGITAL)",
+      "price": 770,
+      "points": 670
+    },
+    {
+      "asin": "B0CM3BDMDV",
+      "title": "ガス灯野良犬探偵団 1 (ヤングジャンプコミックスDIGITAL)",
+      "price": 715,
+      "points": 616
+    },
+    {
+      "asin": "B0CTC4JG3F",
+      "title": "ガス灯野良犬探偵団 2 (ヤングジャンプコミックスDIGITAL)",
+      "price": 715,
+      "points": 616
+    },
+    {
+      "asin": "B0D2NJ5QW8",
+      "title": "ガス灯野良犬探偵団 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 715,
+      "points": 616
+    },
+    {
+      "asin": "B093L2H8GJ",
+      "title": "ジャンケットバンク 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 693,
+      "points": 593
+    },
+    {
+      "asin": "B0BGKS81PB",
+      "title": "カモのネギには毒がある 加茂教授の人間経済学講義 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 680,
+      "points": 580
+    },
+    {
+      "asin": "B0833TP633",
+      "title": "Shrink～精神科医ヨワイ～ 1 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 561
+    },
+    {
+      "asin": "B0847GXTLS",
+      "title": "Shrink～精神科医ヨワイ～ 2 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 561
+    },
+    {
+      "asin": "B08GFRN5NP",
+      "title": "Shrink～精神科医ヨワイ～ 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 561
+    }
+  ],
+  "spares": [
+    {
+      "asin": "B08PBDGXTH",
+      "title": "Shrink～精神科医ヨワイ～ 4 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 561,
+      "flag": "85%還元"
+    },
+    {
+      "asin": "B07VM4D767",
+      "title": "ドラフトキング 1 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 560,
+      "flag": "85%還元"
+    },
+    {
+      "asin": "B07VN5JY38",
+      "title": "ドラフトキング 2 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 560,
+      "flag": "85%還元"
+    },
+    {
+      "asin": "B07ZK8QF42",
+      "title": "ドラフトキング 3 (ヤングジャンプコミックスDIGITAL)",
+      "price": 660,
+      "points": 560,
+      "flag": "85%還元"
+    },
+    {
       "asin": "B01DIHB94W",
       "title": "ヤマノススメ 11 (アース・スターコミックス)",
       "price": 647,
-      "points": 538
+      "points": 538,
+      "flag": "83%還元"
     },
     {
       "asin": "B0B63BHKBC",
       "title": "青春ヘビーローテーション（１０） (フラワーコミックス)",
       "price": 583,
-      "points": 484
-    },
-    {
-      "asin": "B07H56V4W3",
-      "title": "結婚×レンアイ。 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B077X7439G",
-      "title": "結婚×レンアイ。 4 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B01AU78SK6",
-      "title": "オットに恋しちゃダメですか？ 4 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B01N3UQQYZ",
-      "title": "オットに恋しちゃダメですか？ 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B0759JCS1C",
-      "title": "イシャコイH -医者の恋わずらい hyper- 4 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B0723G88WJ",
-      "title": "オットに恋しちゃダメですか？ 6 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B07B9RYLBQ",
-      "title": "イシャコイH -医者の恋わずらい hyper- 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B07GGGMP6V",
-      "title": "ふれるかおる【おまけ描き下ろし付き】 4 (Love Jossie)",
-      "price": 550,
-      "points": 451
-    }
-  ],
-  "spares": [
-    {
-      "asin": "B079SWGWFH",
-      "title": "急がばセフれ。【おまけ描き下ろし付き】 2 (Love Jossie)",
-      "price": 550,
-      "points": 451,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B0DFMJ9KN2",
-      "title": "支配少女くばるちゃん（２） (GANMA!)",
-      "price": 594,
-      "points": 485,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B01HXEXPDY",
-      "title": "幸せをつくる 未来脚本～毎日がときめく「引き寄せ」体験ストーリー～",
-      "price": 594,
-      "points": 485,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B07478S9TZ",
-      "title": "【2017年度版】中小企業診断士試験対策　コア・ロジック思考法で最速1発合格　2次筆記試験の必勝合格法！",
-      "price": 594,
-      "points": 485,
-      "flag": "82%還元"
-    },
-    {
-      "asin": "B08TMQFCJD",
-      "title": "續々さすらいエマノン (RYU COMICS)",
-      "price": 1650,
-      "points": 1352,
-      "flag": "82%還元"
+      "points": 484,
+      "flag": "83%還元"
     }
   ],
   "addons": {
