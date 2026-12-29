@@ -85,8 +85,8 @@ def build() -> None:
         if int(b["paper_price"]) <= 0:
             raise SystemExit(f"paper_price が不正です: {b['asin']}")
 
-    novels = [b for b in books if b["kind"] == "小説"]
-    comics = [b for b in books if b["kind"] != "小説"]
+    novels = sorted((b for b in books if b["kind"] == "小説"), key=lambda b: -int(b["reviews"]))
+    comics = sorted((b for b in books if b["kind"] != "小説"), key=lambda b: -int(b["reviews"]))
 
     paper_total = sum(int(b["paper_price"]) for b in books)
 
