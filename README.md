@@ -1,9 +1,10 @@
-# 時短買い物ラボ — Kindleまとめ買い黒字チェックリスト
+# 時短買い物ラボ — Kindleまとめ買い黒字チェックリスト＋0円・激安Kindle積ん読まとめ
 
 GitHub Pages で公開する静的ページです。
 
 - 公開 URL: https://jitan-lab-lab.github.io/
 - 別パスでも同じページ: https://jitan-lab-lab.github.io/kindle-kuroji/
+- 0円・激安Kindle積ん読セールまとめ: https://jitan-lab-lab.github.io/kindle-sale/
 - リポジトリ: https://github.com/jitan-lab-lab/jitan-lab-lab.github.io
 
 ## 構成
@@ -15,8 +16,13 @@ GitHub Pages で公開する静的ページです。
 | `scripts/build.py` | `data/books.json` + テンプレートから HTML を生成 |
 | `index.html` | 生成物（トップページ）。編集しない |
 | `kindle-kuroji/index.html` | 生成物（同じページ）。編集しない |
-| `assets/style.css` | スタイル（スマホ優先・タップしやすい大きめのチェックボックスとボタン） |
+| `assets/style.css` | スタイル（スマホ優先・タップしやすい大きめのチェックボックスとボタン）。トップページの「0円・激安Kindle積ん読リスト」バナー用の `.sale-banner` もここ |
 | `assets/app.js` | チェックリストの進捗管理（`localStorage` 保存・リセット・「次はこれ」表示） |
+| `data/sale_books.json` | **0円ページの唯一のデータ源**。更新日・0円セール情報・掲載本（人気順）・アソシエイトタグ |
+| `scripts/sale_template.html` | 0円ページの HTML テンプレート（`%%TOKEN%%` をビルド時に置換） |
+| `scripts/build_sale.py` | `data/sale_books.json` + テンプレートから `kindle-sale/index.html` を生成 |
+| `kindle-sale/index.html` | 生成物（0円ページ）。編集しない |
+| `assets/sale.css` | 0円ページ専用の追加スタイル |
 
 ## 更新手順（2時間ごとの自動更新にも使う）
 
@@ -98,10 +104,29 @@ GitHub Pages で公開する静的ページです。
 }
 ```
 
+## 0円・激安Kindle積ん読セールまとめ（`/kindle-sale/`）の更新手順
+
+まとめ買い黒字リスト（`build.py`）とは別枠・別データです。2時間ごとの自動更新（`build.py`）はこのページを触りません。
+
+1. `data/sale_books.json` を書き換える
+   - `updated_at` / `sale.checked_at` を更新
+   - `books` は `kind: "小説"` と `kind: "マンガ"` に分けて、各ジャンル内はレビュー件数の多い順（人気順）
+   - **掲載するのは、タグなしの `https://www.amazon.co.jp/dp/{ASIN}` で実際にKindle版が￥0（購入ボタンの請求額が￥0）と確認できた本だけ**
+2. ビルドする
+   ```sh
+   python3 scripts/build_sale.py
+   ```
+3. コミット＆プッシュする
+   ```sh
+   git add -A && git commit -m "0円Kindleリスト更新 $(date +%F\ %H:%M)" && git push
+   ```
+
+トップページ（`index.html` / `kindle-kuroji/index.html`）の「0円・激安Kindle積ん読リスト」バナーは `scripts/template.html` にあり、`build.py` で再生成しても残ります。
+
 ## ローカル確認
 
 ```sh
 python3 scripts/build.py
 python3 -m http.server 8765
-# http://127.0.0.1:8765/ と http://127.0.0.1:8765/kindle-kuroji/ を開く
+# http://127.0.0.1:8765/ と http://127.0.0.1:8765/kindle-kuroji/ 、http://127.0.0.1:8765/kindle-sale/ を開く
 ```

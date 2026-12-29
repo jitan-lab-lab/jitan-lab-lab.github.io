@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>%%TITLE%%</title>
+<meta name="description" content="%%DESC%%">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="%%CANONICAL%%">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="時短買い物ラボ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="%%TITLE%%">
+<meta property="og:description" content="%%DESC%%">
+<meta property="og:url" content="%%CANONICAL%%">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M18 22h28l-3 22H21z' fill='%23ffd814'/%3E%3Cpath d='M25 22c0-6 3-10 7-10s7 4 7 10' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="%%ASSET_PREFIX%%assets/style.css">
+<link rel="stylesheet" href="%%ASSET_PREFIX%%assets/sale.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="%%HOME%%">
+      <span class="brand-mark" aria-hidden="true">🛍</span>
+      <span>時短買い物ラボ</span>
+    </a>
+    <span class="updated">最終更新 <time datetime="%%UPDATED_ISO%%">%%UPDATED_LABEL%%</time></span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="pr-note" role="note">
+    <span class="pr-badge">PR</span>
+    ※Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。価格・レビュー件数は%%CHECKED_LABEL%%時点のAmazon.co.jpでの表示です。0円セールは予告なく終了することがあるので、購入前に必ず商品ページで価格をご確認ください。
+  </p>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="hero-kicker">%%KICKER%%</p>
+    <h1 id="hero-title" class="hero-title">0円・激安Kindle<br><span class="hero-em">積ん読セールまとめ</span></h1>
+
+    <div class="hero-flow" aria-label="掲載%%NUM_BOOKS%%冊、Kindle版の合計0円">
+      <div class="hero-flow-item">
+        <span>掲載冊数</span>
+        <b>%%NUM_BOOKS%%冊</b>
+      </div>
+      <span class="hero-flow-arrow" aria-hidden="true">→</span>
+      <div class="hero-flow-item">
+        <span>Kindle版の合計</span>
+        <b>0円</b>
+      </div>
+    </div>
+
+    <p class="hero-net"><span>紙の本なら</span><b>%%PAPER_TOTAL%%円 → 0円</b></p>
+    <p class="hero-sub">マイクロマガジン社の人気シリーズ1巻が、いまなら<strong>Kindle版0円</strong>。気になるものは、値段が戻る前に<strong>積んでおきましょう</strong>。</p>
+
+    <ul class="hero-stats">
+      <li><span>小説</span><b>%%NUM_NOVELS%%冊</b></li>
+      <li><span>マンガ</span><b>%%NUM_COMICS%%冊</b></li>
+      <li><span>価格確認日</span><b>%%CHECKED_LABEL%%</b></li>
+    </ul>
+
+    <p class="hero-deadline"><span aria-hidden="true">⏳</span> %%DEADLINE_NOTE%%</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-amazon" href="#list">0円の%%NUM_BOOKS%%冊を見る ↓</a>
+      <a class="btn btn-ghost" href="%%HOME%%">まとめ買い黒字リストはこちら</a>
+    </div>
+  </section>
+
+  <nav class="toc" aria-label="ページ内メニュー">
+    <a href="#list">0円リスト%%NUM_BOOKS%%冊</a>
+    <a href="#novels">小説%%NUM_NOVELS%%冊</a>
+    <a href="#comics">マンガ%%NUM_COMICS%%冊</a>
+    <a href="#howto">0円で積むコツ</a>
+    <a href="#cautions">注意点</a>
+  </nav>
+
+  <section class="section" id="list" aria-labelledby="list-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📚</span>
+      <h2 id="list-h">%%CHECKED_LABEL%%時点で0円だった%%NUM_BOOKS%%冊</h2>
+    </div>
+    <p class="sec-lead">%%LEAD%%</p>
+    <p class="fineprint">※各ジャンル内はレビュー件数の多い順（人気順）です。価格はすべてKindle版のもの。Amazonの商品ページで「ご請求額:￥0」の購入ボタンを確認して掲載しています。</p>
+  </section>
+
+  <section class="section" id="novels" aria-labelledby="novels-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📖</span>
+      <h2 id="novels-h">0円セール：小説（%%NUM_NOVELS%%冊）</h2>
+    </div>
+    <p class="sec-lead">GCノベルズ・GCN文庫の人気作。気になる作品は、小説とコミカライズの両方を0円で押さえておくのもおすすめです。</p>
+
+    <ol class="sale-list">
+%%NOVEL_ITEMS%%
+    </ol>
+  </section>
+
+  <section class="section" id="comics" aria-labelledby="comics-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">🖼️</span>
+      <h2 id="comics-h">0円セール：マンガ（%%NUM_COMICS%%冊）</h2>
+    </div>
+    <p class="sec-lead">ライドコミックスの第1巻。まとめて読める単行本が0円です。</p>
+
+    <ol class="sale-list">
+%%COMIC_ITEMS%%
+    </ol>
+    <p class="fineprint">※「THE COMIC」などの表記はシリーズ名の一部です。同じシリーズの続巻が0円とは限らないので、続きを読む前に各巻の価格を確認してください。</p>
+  </section>
+
+  <section class="section" id="howto" aria-labelledby="howto-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📝</span>
+      <h2 id="howto-h">0円で積むときのコツ</h2>
+    </div>
+    <p class="sec-lead">むずかしいことはありません。買う前に、ボタンの文字だけ確認してください。</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-no" aria-hidden="true">1</div>
+        <div>
+          <h3>商品ページの価格が「￥0」かを見る</h3>
+          <p>「Kindle版 ￥0」と出ていれば対象です。0円セールは予告なく終わって、元の価格に戻ることがあります。<strong>買う直前に商品ページ</strong>で確認してください。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no" aria-hidden="true">2</div>
+        <div>
+          <h3>0円購入のボタンを押す</h3>
+          <p>ボタンは<strong>「注文を確定する（ご請求額:￥0）」</strong>か<strong>「ライブラリに無料で追加する」</strong>のどちらかです。押しても請求は0円。まとめ買いの必要はなく、1冊ずつで大丈夫です。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no" aria-hidden="true">3</div>
+        <div>
+          <h3>Kindleアプリの「ライブラリ」に積んでおく</h3>
+          <p>0円で買った本は、セールが終わって値段が戻っても<strong>ずっと手元に残ります</strong>。読むのはあとで、でOK。積ん読の完成です。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <strong>「読み放題」ボタンと間違えないで：</strong>商品ページには「読み放題（Kindle+）」のボタンも一緒に並んでいることがあります。読み放題は月額制で、初回無料体験に登録が必要な場合があります。本を手元に残したいときは、<strong>「ライブラリに無料で追加する」</strong>か<strong>「注文を確定する（ご請求額:￥0）」</strong>のほうを押してください。
+    </div>
+  </section>
+
+  <section class="section" id="cautions" aria-labelledby="cautions-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">⚠️</span>
+      <h2 id="cautions-h">気をつけておきたいこと</h2>
+    </div>
+    <ul class="caution-list">
+      <li><strong>0円なのは「いま」だけ。</strong>セールは予告なく終了します。掲載後、翌日には元の価格に戻っていることもあります。</li>
+      <li>価格・レビュー件数・評価は%%CHECKED_LABEL%%時点のAmazon.co.jpでの表示です。</li>
+      <li>0円で購入した本にはポイントは付きません（0ポイント）。</li>
+      <li>0円なのは主にシリーズの第1巻です。2巻以降は0円とは限らないので、各巻の商品ページで確認してください。</li>
+      <li>すでにKindleライブラリに入っている本は、もう一度は購入できません。</li>
+      <li>短時間に大量に購入すると制限がかかることがあるので、間隔をあけて1冊ずつどうぞ。</li>
+      <li>本ページのAmazonリンクはアソシエイトタグ付きです。0円の本を買っても、価格は変わりません。</li>
+    </ul>
+  </section>
+
+  <section class="section" id="more" aria-labelledby="more-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">💰</span>
+      <h2 id="more-h">まとめ買いでポイントをもらうなら</h2>
+    </div>
+    <p>Kindle本の「冬の読書応援まとめ買いキャンペーン」のように、まとめて買うとポイントが戻るキャンペーンもやっています。高還元の対象本は、別ページのチェックリストでまとめています。</p>
+    <a class="btn btn-amazon btn-venue" href="%%HOME%%">Kindleまとめ買い 黒字チェックリストを見る</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">時短買い物ラボ</p>
+    <p class="footer-contact">お問い合わせ：<a href="mailto:%%CONTACT_EMAIL%%">%%CONTACT_EMAIL%%</a></p>
+    <p class="footer-note">本ページはAmazonアソシエイト・プログラムを利用しています（PR）。価格・レビュー件数は%%CHECKED_LABEL%%時点のAmazon.co.jpでの表示です。価格やセールの有無は必ず公式ページと各商品ページで最新情報をご確認ください。</p>
+    <p class="footer-meta">最終更新：<time datetime="%%UPDATED_ISO%%">%%UPDATED_LABEL%%</time> ／ 運営：時短買い物ラボ</p>
+  </div>
+</footer>
+
+</body>
+</html>
