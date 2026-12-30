@@ -71,6 +71,45 @@ def book_html(rank: int, b: dict, tag: str) -> str:
       </li>"""
 
 
+def dmm_book_html(rank: int, b: dict, tag: str) -> str:
+    asin = esc(b["next_asin"])
+    dmm_url = esc(b["dmm_url"])
+    title = esc(b["title"])
+    author = esc(b["author"])
+    publisher = esc(b["publisher"])
+    volumes = esc(b["volumes_label"])
+    blurb = esc(b["blurb"])
+    next_title = esc(b["next_title"])
+    price = yen(int(b["next_price"]))
+    points = int(b["next_points"])
+    rate = int(b["next_points_rate"])
+    amazon_url = esc(AMAZON_DP.format(asin=asin, tag=tag))
+    tl = '<span class="dmm-tl">期間限定ポイント</span>' if b.get("time_limited_points") else ""
+    return f"""      <li class="sale-book dmm-book" id="dmm-{asin}">
+        <div class="sale-book-main">
+          <div class="sale-book-top">
+            <span class="rank">{rank}</span>
+            <span class="sale-kind sale-kind-comic">マンガ</span>
+            <span class="sale-label">DMMブックス 10巻無料</span>
+          </div>
+          <h3 class="sale-book-title"><a href="{dmm_url}" target="_blank" rel="noopener">{title}</a></h3>
+          <p class="sale-book-author">{author}（{publisher}・{volumes}）</p>
+          <p class="sale-book-blurb">{blurb}</p>
+          <div class="dmm-next">
+            <span class="dmm-next-label">続き・11巻のKindle版</span>
+            <span class="dmm-next-title">{next_title}</span>
+            <span class="dmm-next-price">￥{price}</span>
+            <span class="dmm-next-points">＋{points}pt（{rate}%）</span>
+            {tl}
+          </div>
+        </div>
+        <div class="dmm-actions">
+          <a class="btn-amazon-sm dmm-dmm-btn" href="{dmm_url}" target="_blank" rel="noopener" aria-label="「{title}」をDMMブックスで無料で読む">DMMで1〜10巻を無料で読む</a>
+          <a class="btn-amazon-sm" href="{amazon_url}" target="_blank" rel="nofollow sponsored noopener" aria-label="「{next_title}」をAmazonで見る">Amazonで11巻を見る</a>
+        </div>
+      </li>"""
+
+
 def build() -> None:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     template = TEMPLATE_PATH.read_text(encoding="utf-8")
@@ -103,6 +142,17 @@ def build() -> None:
     site_name = data.get("site_name", "時短買い物ラボ")
     contact_email = data.get("contact_email", "")
 
+    dmm = data.get("dmm_campaign") or {}
+    dmm_books = dmm.get("books", [])
+    for b in dmm_books:
+        if not ASIN_RE.match(b["next_asin"]):
+            raise SystemExit(f"DMM続き巻のASINの形式が不正です: {b['next_asin']}")
+        if int(b["next_price"]) <= 0:
+            raise SystemExit(f"DMM続き巻の価格が不正です: {b['next_asin']}")
+    dmm_items = "\n".join(dmm_book_html(i, b, tag) for i, b in enumerate(dmm_books, 1))
+    dmm_total_price = sum(int(b["next_price"]) for b in dmm_books)
+    dmm_total_points = sum(int(b["next_points"]) for b in dmm_books)
+
     title = (
         f"0円・激安Kindle積ん読セールまとめ｜{sale['publisher']}の人気作{n}冊がぜんぶ0円"
         f"（{updated_label}時点）｜{site_name}"
@@ -111,6 +161,8 @@ def build() -> None:
         f"{updated_label}時点でAmazon.co.jpの商品ページを確認し、実際に0円で購入できた"
         f"Kindle本{n}冊（小説{len(novels)}冊・マンガ{len(comics)}冊）を人気順にまとめました。"
         f"紙の本なら合計{yen(paper_total)}円分。0円セールは予告なく終了するので、気になる本はお早めに。"
+        f"あわせて、DMMブックスで人気漫画10作品が10巻まで無料になるキャンペーン（〜2027/1/11）と、"
+        f"続きの11巻をAmazonのKindle版で確認できるコーナーも掲載しています。"
     )
 
     tokens = {
@@ -133,6 +185,16 @@ def build() -> None:
         "CONTACT_EMAIL": esc(contact_email),
         "ASSET_PREFIX": "../",
         "HOME": "../",
+        "DMM_ITEMS": dmm_items,
+        "DMM_NUM": str(len(dmm_books)),
+        "DMM_LEAD": esc(dmm.get("lead", "")),
+        "DMM_NOTE": esc(dmm.get("note", "")),
+        "DMM_DEADLINE": esc(dmm.get("deadline_label", "")),
+        "DMM_PERIOD": esc(dmm.get("period_label", "")),
+        "DMM_CHECKED_LABEL": esc(str(dmm.get("checked_at", "")).replace("-", "/")),
+        "DMM_SPECIAL_URL": esc(dmm.get("special_url", "")),
+        "DMM_TOTAL_PRICE": yen(dmm_total_price),
+        "DMM_TOTAL_POINTS": str(dmm_total_points),
     }
 
     html_text = template

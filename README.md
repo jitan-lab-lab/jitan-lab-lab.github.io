@@ -112,6 +112,7 @@ GitHub Pages で公開する静的ページです。
    - `updated_at` / `sale.checked_at` を更新
    - `books` は `kind: "小説"` と `kind: "マンガ"` に分けて記載（ビルド時に各ジャンル内がレビュー件数の多い順＝人気順に自動で並べ替えられる）
    - **掲載するのは、タグなしの `https://www.amazon.co.jp/dp/{ASIN}` で実際にKindle版が￥0（購入ボタンの請求額が￥0）と確認できた本だけ**
+   - `dmm_campaign` は「DMMブックス 10巻無料 × 続きはAmazonで」セクション用。`dmm_url` はアフィリエイトタグなしの公式URL、`next_asin` / `next_price` / `next_points` は続き（11巻）のKindle版をタグなし商品ページで確認した値（Amazonリンクには自動で `?tag=` が付く）
 2. ビルドする
    ```sh
    python3 scripts/build_sale.py

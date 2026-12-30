@@ -65,7 +65,7 @@
 
     <div class="hero-cta">
       <a class="btn btn-amazon" href="#list">0円の%%NUM_BOOKS%%冊を見る ↓</a>
-      <a class="btn btn-ghost" href="%%HOME%%">まとめ買い黒字リストはこちら</a>
+      <a class="btn btn-ghost" href="#dmm">DMMブックス10巻無料を見る ↓</a>
     </div>
   </section>
 
@@ -73,6 +73,7 @@
     <a href="#list">0円リスト%%NUM_BOOKS%%冊</a>
     <a href="#novels">小説%%NUM_NOVELS%%冊</a>
     <a href="#comics">マンガ%%NUM_COMICS%%冊</a>
+    <a href="#dmm">DMM10巻無料</a>
     <a href="#howto">0円で積むコツ</a>
     <a href="#cautions">注意点</a>
   </nav>
@@ -109,6 +110,28 @@
 %%COMIC_ITEMS%%
     </ol>
     <p class="fineprint">※「THE COMIC」などの表記はシリーズ名の一部です。同じシリーズの続巻が0円とは限らないので、続きを読む前に各巻の価格を確認してください。</p>
+  </section>
+
+  <section class="section" id="dmm" aria-labelledby="dmm-h">
+    <div class="sec-head">
+      <span class="sec-icon" aria-hidden="true">📚</span>
+      <h2 id="dmm-h">DMMブックス 10巻無料（〜1/11）× 続きはAmazonで</h2>
+    </div>
+    <p class="sec-lead">%%DMM_LEAD%%</p>
+
+    <div class="dmm-summary" aria-label="DMMブックス10巻無料のまとめ">
+      <div><span>10巻まで無料</span><b>%%DMM_NUM%%作品</b></div>
+      <div><span>続き11巻のKindle合計</span><b>￥%%DMM_TOTAL_PRICE%%</b></div>
+      <div><span>11巻でもらえるポイント</span><b>%%DMM_TOTAL_POINTS%%pt</b></div>
+    </div>
+    <p class="hero-deadline"><span aria-hidden="true">⏳</span> 無料で読めるのは %%DMM_DEADLINE%%</p>
+
+    <ol class="sale-list">
+%%DMM_ITEMS%%
+    </ol>
+
+    <p class="fineprint">※%%DMM_NOTE%%</p>
+    <p class="fineprint">※DMMブックスの「無料で読む」は期間限定の無料公開です。期間終了後は読めなくなる場合があります。キャンペーンの最新情報は<a href="%%DMM_SPECIAL_URL%%" target="_blank" rel="noopener">DMMブックス SUPER SALE 特設ページ</a>で確認できます。</p>
   </section>
 
   <section class="section" id="howto" aria-labelledby="howto-h">

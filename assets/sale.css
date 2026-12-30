@@ -139,3 +139,95 @@
   }
   .sale-book .sale-book-btn { width: auto; }
 }
+
+/* ---------- DMMブックス 10巻無料 × 続きはAmazonで ---------- */
+.dmm-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 12px 0 14px;
+}
+.dmm-summary > div {
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  box-shadow: var(--shadow);
+}
+.dmm-summary span {
+  display: block;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.dmm-summary b {
+  display: block;
+  margin-top: 2px;
+  font-size: 19px;
+  line-height: 1.3;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.dmm-next {
+  margin-top: 8px;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--body);
+}
+.dmm-next-label {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 11px;
+  font-weight: 700;
+}
+.dmm-next-title { font-weight: 700; color: var(--ink); }
+.dmm-next-price {
+  margin-left: 6px;
+  font-weight: 800;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.dmm-next-points {
+  margin-left: 4px;
+  font-weight: 800;
+  color: #0f766e;
+  font-variant-numeric: tabular-nums;
+}
+.dmm-tl {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #c2410c;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.dmm-actions {
+  display: grid;
+  gap: 8px;
+}
+.dmm-book .dmm-actions a { width: 100%; }
+.dmm-dmm-btn {
+  background: #0f766e;
+  border-color: #0b5f59;
+  color: #fff !important;
+  box-shadow: 0 2px 0 #0b5f59;
+}
+.dmm-dmm-btn:active { box-shadow: none; }
+
+@media (min-width: 600px) {
+  .dmm-book .dmm-actions a { width: auto; min-width: 190px; }
+}
