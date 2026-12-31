@@ -5,6 +5,7 @@ GitHub Pages で公開する静的ページです。
 - 公開 URL: https://jitan-lab-lab.github.io/
 - 別パスでも同じページ: https://jitan-lab-lab.github.io/kindle-kuroji/
 - 0円・激安Kindle積ん読セールまとめ: https://jitan-lab-lab.github.io/kindle-sale/
+- 初売り・福袋2027 損しない攻略まとめ: https://jitan-lab-lab.github.io/hatsuuri-2027/
 - リポジトリ: https://github.com/jitan-lab-lab/jitan-lab-lab.github.io
 
 ## 構成
@@ -23,6 +24,8 @@ GitHub Pages で公開する静的ページです。
 | `scripts/build_sale.py` | `data/sale_books.json` + テンプレートから `kindle-sale/index.html` を生成 |
 | `kindle-sale/index.html` | 生成物（0円ページ）。編集しない |
 | `assets/sale.css` | 0円ページ専用の追加スタイル |
+| `hatsuuri-2027/index.html` | 初売り・福袋2027 損しない攻略まとめ（手書きページ。楽天アフィリエイト＋Amazonアソシエイト） |
+| `assets/hatsuuri.css` | 初売り・福袋ページ専用の追加スタイル |
 
 ## 更新手順（2時間ごとの自動更新にも使う）
 

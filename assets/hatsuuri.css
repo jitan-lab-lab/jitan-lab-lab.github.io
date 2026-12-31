@@ -1,0 +1,389 @@
+/* 時短買い物ラボ — 初売り・福袋2027 損しない攻略まとめ（/hatsuuri-2027/）用の追加スタイル。
+   style.css のデザイントークン（--main など）と共通クラスをそのまま使います。 */
+
+/* ---------- 初売りカレンダー ---------- */
+.cal-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.cal-card {
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  box-shadow: var(--shadow);
+}
+.cal-card.is-key {
+  border-color: #fbbf24;
+  background: linear-gradient(180deg, #fffbeb, #fff 50%);
+}
+.cal-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.cal-date {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 2px 9px;
+  border-radius: 8px;
+  background: var(--main);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.cal-card.is-key .cal-date { background: #b45309; }
+.cal-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 1px 8px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.cal-tag.is-hot {
+  background: #fef3c7;
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+.cal-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.cal-desc {
+  margin: 4px 0 0 !important;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--body);
+}
+.cal-desc strong { color: var(--ink); }
+.cal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.cal-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--main);
+  background: #fff;
+  color: var(--main-dark) !important;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  line-height: 1.4;
+}
+.cal-link:focus-visible { outline: 3px solid #5eead4; outline-offset: 2px; }
+.cal-link.is-amazon {
+  border-color: var(--amazon-line);
+  background: var(--amazon);
+  color: #111 !important;
+}
+.cal-link.is-rakuten {
+  border-color: #fca5a5;
+  background: #fef2f2;
+  color: #b91c1c !important;
+}
+
+/* ---------- エントリー忘れ防止チェック ---------- */
+.sub-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0 4px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.entry-check {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.entry-check li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: #fff;
+  border: 1.5px solid var(--teal-line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.7;
+  box-shadow: var(--shadow);
+}
+.entry-check .box {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 6px;
+  border: 2px solid var(--main);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--main);
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1;
+}
+.entry-check b {
+  display: block;
+  color: var(--ink);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.entry-check .due {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #b45309;
+}
+
+/* ---------- 3つの罠 ---------- */
+.trap-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.trap-card {
+  display: flex;
+  gap: 12px;
+  background: #fff;
+  border: 1.5px solid #fecaca;
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  box-shadow: var(--shadow);
+}
+.trap-no {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #dc2626;
+  color: #fff;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  line-height: 1;
+}
+.trap-card h3 {
+  margin: 0 0 3px;
+  font-size: 14.5px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.trap-card p {
+  margin: 0 !important;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--body);
+}
+.trap-card strong { color: var(--ink); }
+
+/* ---------- ネタバレ福袋カード ---------- */
+.fuku-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.fuku-card {
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 120px;
+}
+.fuku-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+.fuku-cat {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 1px 8px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.fuku-cat-gourmet {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #c2410c;
+}
+.fuku-cat-daily {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #0f766e;
+}
+.fuku-shop {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 1px 8px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.fuku-name {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.fuku-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 2px !important;
+  line-height: 1.4;
+}
+.fuku-yen {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+.fuku-note {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--main-dark);
+}
+.fuku-rating {
+  margin: 2px 0 0 !important;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--body);
+  font-variant-numeric: tabular-nums;
+}
+.fuku-rating .star { color: #f59e0b; }
+.fuku-rating .rev { color: var(--muted); }
+.fuku-body {
+  margin: 6px 0 0 !important;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--body);
+}
+.fuku-body strong { color: var(--ink); }
+.fuku-detail {
+  margin: 8px 0 0 !important;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--body);
+}
+.fuku-detail b { color: var(--ink); }
+.fuku-detail p { margin: 0 0 3px !important; }
+.fuku-detail p:last-child { margin-bottom: 0 !important; }
+.fuku-cta { margin-top: 10px; }
+.fuku-btn-rakuten {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: #bf0000;
+  border: 1px solid #8f0000;
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 2px 0 #8f0000;
+  transition: transform .1s ease, box-shadow .1s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.fuku-btn-rakuten:active { transform: translateY(2px); box-shadow: none; }
+.fuku-btn-rakuten:focus-visible { outline: 3px solid #fca5a5; outline-offset: 2px; }
+@media (min-width: 600px) {
+  .fuku-btn-rakuten { width: auto; min-width: 240px; }
+}
+
+/* ---------- あわせて読みたい ---------- */
+.more-links {
+  display: grid;
+  gap: 8px;
+}
+.more-link {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 12px;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--ink);
+}
+.more-link:focus-visible { outline: 3px solid #5eead4; outline-offset: 2px; }
+.more-link .ico {
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #ecfdf5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 1;
+}
+.more-link b {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+.more-link small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.55;
+}
