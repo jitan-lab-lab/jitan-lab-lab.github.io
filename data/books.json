@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2027-01-01",
   "associate_tag": "bohemian0c-22",
   "site_name": "時短買い物ラボ",
   "contact_email": "ono.muse.bon@gmail.com",
   "campaign": {
     "name": "Kindle本 冬の読書応援まとめ買いキャンペーン",
-    "week_label": "第2週",
-    "deadline_label": "12月24日（木）23:59",
+    "week_label": "第4週",
+    "deadline_label": "1月7日（木）23:59",
     "period_label": "2026年12月11日(金)0:00〜2027年1月14日(木)23:59",
     "week_rule": "金曜0:00〜木曜23:59の1週間ごと・全5回",
     "tier_rule": "同じ週に4〜7冊で5%、8〜11冊で10%、12〜15冊で15%",
@@ -16,97 +16,116 @@
   },
   "books": [
     {
-      "asin": "B01DIHB94W",
-      "title": "ヤマノススメ 11 (アース・スターコミックス)",
-      "price": 647,
-      "points": 538
+      "asin": "B01GVGRQ8K",
+      "title": "狂四郎2030 6 (ヤングジャンプコミックスDIGITAL)",
+      "price": 770,
+      "points": 670
     },
     {
-      "asin": "B01M073GX9",
-      "title": "BLEACH モノクロ版 74 (ジャンプコミックスDIGITAL)",
-      "price": 638,
-      "points": 528
+      "asin": "B01GVGRQF8",
+      "title": "狂四郎2030 7 (ヤングジャンプコミックスDIGITAL)",
+      "price": 770,
+      "points": 670
     },
     {
-      "asin": "B0DFMJ9KN2",
-      "title": "支配少女くばるちゃん（２） (GANMA!)",
+      "asin": "B076KXLKKV",
+      "title": "グランクレスト戦記 2 (ヤングアニマルコミックス)",
+      "price": 759,
+      "points": 660
+    },
+    {
+      "asin": "B00ES8F9Y2",
+      "title": "東京闇虫 7 (ジェッツコミックス)",
+      "price": 759,
+      "points": 660
+    },
+    {
+      "asin": "B00AENH11E",
+      "title": "みどりのマキバオー 6 (ジャンプコミックスDIGITAL)",
+      "price": 711,
+      "points": 611
+    },
+    {
+      "asin": "B00AENH13W",
+      "title": "みどりのマキバオー 7 (ジャンプコミックスDIGITAL)",
+      "price": 711,
+      "points": 611
+    },
+    {
+      "asin": "B00AENH14Q",
+      "title": "みどりのマキバオー 8 (ジャンプコミックスDIGITAL)",
+      "price": 711,
+      "points": 611
+    },
+    {
+      "asin": "B093WG7SFV",
+      "title": "女神のカフェテラス（１） (週刊少年マガジンコミックス)",
+      "price": 627,
+      "points": 539
+    },
+    {
+      "asin": "B09P168F5K",
+      "title": "運命の人に出会う話（１） (デザートコミックス)",
+      "price": 627,
+      "points": 539
+    },
+    {
+      "asin": "B01MRY6BVF",
+      "title": "不滅のあなたへ（１） (週刊少年マガジンコミックス)",
       "price": 594,
-      "points": 485
+      "points": 506
     },
     {
-      "asin": "B07FQCRJK6",
-      "title": "DINER ダイナー 4 (ヤングジャンプコミックスDIGITAL)",
+      "asin": "B076516JJG",
+      "title": "彼女、お借りします（１） (週刊少年マガジンコミックス)",
       "price": 594,
-      "points": 495
+      "points": 506
     },
     {
-      "asin": "B0B63BHKBC",
-      "title": "青春ヘビーローテーション（１０） (フラワーコミックス)",
-      "price": 583,
-      "points": 484
+      "asin": "B009KWU90U",
+      "title": "のだめカンタービレ（１） (Ｋｉｓｓコミックス)",
+      "price": 594,
+      "points": 506
     },
     {
-      "asin": "B0789KWWR2",
-      "title": "DINER ダイナー 1 (ヤングジャンプコミックスDIGITAL)",
-      "price": 565,
-      "points": 466
+      "asin": "B09TF1DNJZ",
+      "title": "薫る花は凛と咲く（１） (マガジンポケットコミックス)",
+      "price": 594,
+      "points": 506
     },
     {
-      "asin": "B07BK5F4RY",
-      "title": "DINER ダイナー 3 (ヤングジャンプコミックスDIGITAL)",
-      "price": 565,
-      "points": 466
+      "asin": "B009KYC3BG",
+      "title": "ちはやふる（２） (BE・LOVEコミックス)",
+      "price": 594,
+      "points": 506
     },
     {
-      "asin": "B01N3UQQYZ",
-      "title": "オットに恋しちゃダメですか？ 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B07B9RYLBQ",
-      "title": "イシャコイH -医者の恋わずらい hyper- 5 (白泉社レディース・コミックス)",
-      "price": 558,
-      "points": 459
-    },
-    {
-      "asin": "B0BLRYQJ5B",
-      "title": "青春ヘビーローテーション（１１） (フラワーコミックス)",
-      "price": 506,
-      "points": 407
-    },
-    {
-      "asin": "B0CHJ82RVW",
-      "title": "青春ヘビーローテーション（１２） (フラワーコミックス)",
-      "price": 506,
-      "points": 407
-    },
-    {
-      "asin": "B08CXQLXTD",
-      "title": "青春ヘビーローテーション（１） (フラワーコミックス)",
-      "price": 484,
-      "points": 385
-    },
-    {
-      "asin": "B08CXX6S27",
-      "title": "青春ヘビーローテーション（２） (フラワーコミックス)",
-      "price": 484,
-      "points": 385
-    },
-    {
-      "asin": "B08Q75NTB4",
-      "title": "青春ヘビーローテーション（４） (フラワーコミックス)",
-      "price": 484,
-      "points": 385
-    },
-    {
-      "asin": "B09223G4R6",
-      "title": "青春ヘビーローテーション（５） (フラワーコミックス)",
-      "price": 484,
-      "points": 385
+      "asin": "B01BL84WSU",
+      "title": "炎炎ノ消防隊（１） (週刊少年マガジンコミックス)",
+      "price": 594,
+      "points": 506
     }
   ],
-  "spares": [],
+  "spares": [
+    {
+      "asin": "B08PP58FQR",
+      "title": "うるわしの宵の月（１） (デザートコミックス)",
+      "price": 594,
+      "points": 506
+    },
+    {
+      "asin": "B0CHF7B3VN",
+      "title": "恋せよまやかし天使ども（１） (デザートコミックス)",
+      "price": 594,
+      "points": 506
+    },
+    {
+      "asin": "B01GPQWG1S",
+      "title": "２９歳独身中堅冒険者の日常（１） (週刊少年マガジンコミックス)",
+      "price": 594,
+      "points": 506
+    }
+  ],
   "addons": {
     "kindle_plus": {
       "name": "Kindle+（旧Kindle Unlimited）",
