@@ -52,8 +52,8 @@
       </div>
     </div>
 
-    <p class="hero-net"><span>紙の本なら</span><b>%%PAPER_TOTAL%%円 → 0円</b></p>
-    <p class="hero-sub">マイクロマガジン社の人気シリーズ1巻が、いまなら<strong>Kindle版0円</strong>。気になるものは、値段が戻る前に<strong>積んでおきましょう</strong>。</p>
+    <p class="hero-net"><span>通常価格なら</span><b>%%PAPER_TOTAL%%円 → 0円</b></p>
+    <p class="hero-sub">%%PUBLISHER%%の人気シリーズ第1巻が、いまなら<strong>Kindle版0円</strong>。気になるものは、値段が戻る前に<strong>積んでおきましょう</strong>。</p>
 
     <ul class="hero-stats">
       <li><span>小説</span><b>%%NUM_NOVELS%%冊</b></li>
@@ -84,7 +84,7 @@
       <h2 id="list-h">%%CHECKED_LABEL%%時点で0円だった%%NUM_BOOKS%%冊</h2>
     </div>
     <p class="sec-lead">%%LEAD%%</p>
-    <p class="fineprint">※各ジャンル内はレビュー件数の多い順（人気順）です。価格はすべてKindle版のもの。Amazonの商品ページで「ご請求額:￥0」の購入ボタンを確認して掲載しています。</p>
+    <p class="fineprint">※各ジャンル内はレビュー件数の多い順（人気順）です。価格はすべてKindle版のもの。Amazonの商品ページで「Kindle 価格:￥0」または「100％割引で￥0」の購入ボタンを確認して掲載しています。「通常価格」はAmazonの商品ページに表示される参考価格（紙の本の価格または過去価格）です。</p>
   </section>
 
   <section class="section" id="novels" aria-labelledby="novels-h">
@@ -104,12 +104,12 @@
       <span class="sec-icon" aria-hidden="true">🖼️</span>
       <h2 id="comics-h">0円セール：マンガ（%%NUM_COMICS%%冊）</h2>
     </div>
-    <p class="sec-lead">ライドコミックスの第1巻。まとめて読める単行本が0円です。</p>
+    <p class="sec-lead">%%COMICS_LEAD%%</p>
 
     <ol class="sale-list">
 %%COMIC_ITEMS%%
     </ol>
-    <p class="fineprint">※「THE COMIC」などの表記はシリーズ名の一部です。同じシリーズの続巻が0円とは限らないので、続きを読む前に各巻の価格を確認してください。</p>
+    <p class="fineprint">%%COMICS_FINE%%</p>
   </section>
 
   <section class="section" id="dmm" aria-labelledby="dmm-h">
@@ -179,7 +179,7 @@
       <li><strong>0円なのは「いま」だけ。</strong>セールは予告なく終了します。掲載後、翌日には元の価格に戻っていることもあります。</li>
       <li>価格・レビュー件数・評価は%%CHECKED_LABEL%%時点のAmazon.co.jpでの表示です。</li>
       <li>0円で購入した本にはポイントは付きません（0ポイント）。</li>
-      <li>0円なのは主にシリーズの第1巻です。2巻以降は0円とは限らないので、各巻の商品ページで確認してください。</li>
+      <li>0円なのは主に各シリーズの第1巻です。2巻以降も0円の作品がありますが、価格は巻ごとに確認してください。</li>
       <li>すでにKindleライブラリに入っている本は、もう一度は購入できません。</li>
       <li>短時間に大量に購入すると制限がかかることがあるので、間隔をあけて1冊ずつどうぞ。</li>
       <li>本ページのAmazonリンクはアソシエイトタグ付きです。0円の本を買っても、価格は変わりません。</li>

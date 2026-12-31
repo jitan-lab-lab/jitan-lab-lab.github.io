@@ -65,7 +65,7 @@ def book_html(rank: int, b: dict, tag: str) -> str:
           <p class="sale-book-author">{author}</p>
           <p class="sale-book-rating"><span class="star" aria-hidden="true">★</span> {rating}<span class="sale-book-reviews">（{reviews}件のレビュー）</span></p>
           <p class="sale-book-blurb">{blurb}</p>
-          <p class="sale-book-price"><span class="sale-zero">Kindle版 ￥0</span><span class="sale-was">紙の本 ￥{paper}</span></p>
+          <p class="sale-book-price"><span class="sale-zero">Kindle版 ￥0</span><span class="sale-was">通常価格 ￥{paper}</span></p>
         </div>
         <a class="btn-amazon-sm sale-book-btn" href="{url}" target="_blank" rel="nofollow sponsored noopener" aria-label="「{title}」をAmazonで見る（Kindle版 0円）">Amazonで見る</a>
       </li>"""
@@ -157,10 +157,14 @@ def build() -> None:
         f"0円・激安Kindle積ん読セールまとめ｜{sale['publisher']}の人気作{n}冊がぜんぶ0円"
         f"（{updated_label}時点）｜{site_name}"
     )
+    kind_split = (
+        f"小説{len(novels)}冊・マンガ{len(comics)}冊" if novels and comics
+        else (f"小説{len(novels)}冊" if novels else f"マンガ{len(comics)}冊")
+    )
     desc = (
         f"{updated_label}時点でAmazon.co.jpの商品ページを確認し、実際に0円で購入できた"
-        f"Kindle本{n}冊（小説{len(novels)}冊・マンガ{len(comics)}冊）を人気順にまとめました。"
-        f"紙の本なら合計{yen(paper_total)}円分。0円セールは予告なく終了するので、気になる本はお早めに。"
+        f"Kindle本{n}冊（{kind_split}）を人気順にまとめました。"
+        f"通常価格なら合計{yen(paper_total)}円分。0円セールは予告なく終了するので、気になる本はお早めに。"
         f"あわせて、DMMブックスで人気漫画10作品が10巻まで無料になるキャンペーン（〜2027/1/11）と、"
         f"続きの11巻をAmazonのKindle版で確認できるコーナーも掲載しています。"
     )
@@ -175,6 +179,8 @@ def build() -> None:
         "PUBLISHER": esc(sale["publisher"]),
         "KICKER": esc(sale["headline_kicker"]),
         "LEAD": esc(sale["lead"]),
+        "COMICS_LEAD": esc(sale.get("comics_lead", "人気シリーズの第1巻。まとめて読める単行本が0円です。")),
+        "COMICS_FINE": esc(sale.get("comics_fine", "※同じシリーズの続巻が0円とは限らないので、続きを読む前に各巻の価格を確認してください。")),
         "DEADLINE_NOTE": esc(sale["deadline_note"]),
         "NUM_BOOKS": str(n),
         "NUM_NOVELS": str(len(novels)),
@@ -204,10 +210,20 @@ def build() -> None:
     if leftover:
         raise SystemExit(f"未置換のトークンがあります: {sorted(set(leftover))}")
 
+    # 冊数が0のセクション（小説・マンガ）は見出し・目次・統計から取り除く
+    if not novels:
+        html_text = re.sub(r'\n  <section class="section" id="novels".*?</section>\n', "\n", html_text, flags=re.S)
+        html_text = re.sub(r'\n    <a href="#novels">[^<]*</a>', "", html_text)
+        html_text = re.sub(r'\n      <li><span>小説</span><b>[^<]*</b></li>', "", html_text)
+    if not comics:
+        html_text = re.sub(r'\n  <section class="section" id="comics".*?</section>\n', "\n", html_text, flags=re.S)
+        html_text = re.sub(r'\n    <a href="#comics">[^<]*</a>', "", html_text)
+        html_text = re.sub(r'\n      <li><span>マンガ</span><b>[^<]*</b></li>', "", html_text)
+
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(html_text, encoding="utf-8")
     print(f"wrote {OUT_PATH.relative_to(ROOT)} ({len(html_text):,} chars)")
-    print(f"掲載 {n}冊（小説 {len(novels)} / マンガ {len(comics)}） 紙の本の合計 {yen(paper_total)}円")
+    print(f"掲載 {n}冊（小説 {len(novels)} / マンガ {len(comics)}） 通常価格の合計 {yen(paper_total)}円")
 
 
 if __name__ == "__main__":
