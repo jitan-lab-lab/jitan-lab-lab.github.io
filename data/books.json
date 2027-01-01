@@ -40,6 +40,12 @@
       "points": 630
     },
     {
+      "asin": "B01M4KALVN",
+      "title": "Dr.キリコ～白い死神～ 1 (ヤングチャンピオン・コミックス)",
+      "price": 704,
+      "points": 627
+    },
+    {
       "asin": "B0CCR5G726",
       "title": "異世界でテイムした最強の使い魔は、幼馴染の美少女でした(１) (ジャルダンコミックス)",
       "price": 733,
@@ -64,26 +70,8 @@
       "points": 611
     },
     {
-      "asin": "B01MRY6BVF",
-      "title": "不滅のあなたへ（１） (週刊少年マガジンコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
       "asin": "B07F7784RJ",
       "title": "ながたんと青と－いちかの料理帖－（１） (Ｋｉｓｓコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
-      "asin": "B0CXYBGPCT",
-      "title": "盤上のオリオン（１） (週刊少年マガジンコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
-      "asin": "B087Q5HY7T",
-      "title": "カッコウの許嫁（１） (週刊少年マガジンコミックス)",
       "price": 594,
       "points": 506
     },
@@ -94,38 +82,13 @@
       "points": 506
     },
     {
-      "asin": "B0CHF7B3VN",
-      "title": "恋せよまやかし天使ども（１） (デザートコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
-      "asin": "B0BYS5LCK4",
-      "title": "むせるくらいの愛をあげる（１） (デザートコミックス)",
+      "asin": "B009KYC24Y",
+      "title": "ＦＡＩＲＹ ＴＡＩＬ（３） (週刊少年マガジンコミックス)",
       "price": 594,
       "points": 506
     }
   ],
-  "spares": [
-    {
-      "asin": "B0BCHWWYQW",
-      "title": "きみの横顔を見ていた（１） (別冊フレンドコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
-      "asin": "B09YY6C7HW",
-      "title": "隣のステラ（１） (別冊フレンドコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
-      "asin": "B009KYC1UY",
-      "title": "ＦＡＩＲＹ　ＴＡＩＬ（１） (週刊少年マガジンコミックス)",
-      "price": 594,
-      "points": 506
-    }
-  ],
+  "spares": [],
   "addons": {
     "kindle_plus": {
       "name": "Kindle+（旧Kindle Unlimited）",
