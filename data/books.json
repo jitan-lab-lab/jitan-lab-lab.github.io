@@ -58,12 +58,6 @@
       "points": 611
     },
     {
-      "asin": "B009KYC24Y",
-      "title": "ＦＡＩＲＹ ＴＡＩＬ（３） (週刊少年マガジンコミックス)",
-      "price": 594,
-      "points": 506
-    },
-    {
       "asin": "B0CM2WT8SZ",
       "title": "Dr.コトー診療所 愛蔵版 1 (アルト出版)",
       "price": 1,
@@ -87,6 +81,13 @@
     {
       "asin": "B0B11JS26K",
       "title": "CUFFS 傷だらけの地図(新装版EX)2 (SMART COMICS)",
+      "price": 1,
+      "points": 0,
+      "note": "冊数調整の1円本（実測1円・0pt）"
+    },
+    {
+      "asin": "B08XPXHYLF",
+      "title": "なみだ坂診療所 完全版1巻",
       "price": 1,
       "points": 0,
       "note": "冊数調整の1円本（実測1円・0pt）"
