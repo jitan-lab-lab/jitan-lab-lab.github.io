@@ -108,6 +108,8 @@ def book_html(row: dict, tag: str, is_next: bool) -> str:
         card_html = "<b>0円</b>（ポイントで払える）"
     url = esc(AMAZON_DP.format(asin=asin, tag=tag))
     cls = "book is-next" if is_next else "book"
+    note = b.get("note")
+    note_html = f'\n            <span class="book-note">※{esc(note)}</span>' if note else ""
     return f"""      <li class="{cls}" id="book-{asin}" data-asin="{asin}" data-rank="{row['rank']}" data-price="{price}" data-points="{points}" data-card="{card}">
         <label class="book-main" for="chk-{asin}">
           <input type="checkbox" class="chk" id="chk-{asin}" value="{asin}" aria-label="{title}を購入済みにする">
@@ -117,7 +119,7 @@ def book_html(row: dict, tag: str, is_next: bool) -> str:
               <span class="next-badge">次はこれ</span>
               <span class="checked-badge">✓ 購入済み</span>
             </span>
-            <span class="book-title">{title}</span>
+            <span class="book-title">{title}</span>{note_html}
             <span class="book-price"><b>{yen(price)}円</b><span class="arrow" aria-hidden="true">→</span><b>{yen(points)}pt</b><span class="rate">還元率 {pct(price, points)}</span></span>
             <span class="book-pay">カード払い目安 {card_html}<span class="book-net">実質 {yen(real)}円</span></span>
           </span>
@@ -253,14 +255,21 @@ def build() -> None:
     per_book = (burden / n) if n else 0.0
     per_book_label = per_book_label_for(burden, n)
 
+    # 冊数調整の1円本（note付き）は還元率の集計・最低還元率ラインから外す
+    adjust_books = [b for b in books if b.get("note")]
+
     # 掲載本の還元率の内訳（例: 91%×1冊＋84%×4冊＋83%×7冊）
     rate_counts: dict[int, int] = {}
     for b in books:
+        if b.get("note"):
+            continue
         price_b = int(b["price"])
         points_b = int(b["points"])
         rate_b = int(round(points_b / price_b * 100)) if price_b else 0
         rate_counts[rate_b] = rate_counts.get(rate_b, 0) + 1
     rate_summary = "＋".join(f"{r}%×{c}冊" for r, c in sorted(rate_counts.items(), reverse=True))
+    if adjust_books:
+        rate_summary += f"＋1円調整本{len(adjust_books)}冊"
 
     rows, card_total, last_purse = simulate_card_payments(books)
 
@@ -320,8 +329,9 @@ def build() -> None:
             f"Kindleまとめ買い 黒字チェックリスト｜{n}冊で実質+{yen(net)}pt"
             f"・{updated_label}更新｜{site_name}"
         )
+        adjust_label = f"高還元{n - len(adjust_books)}冊＋1円調整本{len(adjust_books)}冊" if adjust_books else f"高還元{n}冊"
         desc = (
-            f"Kindle本まとめ買いキャンペーン、{updated_label}時点の高還元{n}冊チェックリスト。"
+            f"Kindle本まとめ買いキャンペーン、{updated_label}時点の{adjust_label}チェックリスト。"
             f"{yen(total_price)}円で{yen(total_return)}pt戻り実質+{yen(net)}pt。"
             f"手持ち0ptでもカード払い約{yen(card_total)}円。"
             "タップで購入済みを管理できます（PR）。"
@@ -374,10 +384,12 @@ def build() -> None:
             )
             why_intro = f"{esc(updated_label)}時点で還元率が87〜90%の本を集めると、{n}冊でこうなります。"
         else:
+            adjust_note = "".join(f"<br>※{esc(b['note'])}" for b in adjust_books)
             checklist_note = (
                 f"※{esc(updated_label)}時点の実測では、掲載{n}冊の還元率は{esc(rate_summary)}。"
                 f"{n}冊の上乗せ{rate}%を入れると還元率は{return_pct_label}、差し引きで+{yen(net)}ptになります。"
                 "読む予定のない巻まで無理にそろえる必要はありません。"
+                f"{adjust_note}"
             )
             why_intro = f"{esc(updated_label)}時点で還元が残っていた本（{esc(rate_summary)}）を集めると、{n}冊でこうなります。"
         why_h = "なぜ黒字になるの？ 数字で見てみます"

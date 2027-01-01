@@ -661,6 +661,14 @@ button { font-family: inherit; }
   color: var(--ink);
 }
 .book.is-checked .book-title { color: #475569; }
+.book-note {
+  display: block;
+  margin-top: 2px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #b45309;
+}
 .book-price {
   display: flex;
   align-items: center;
