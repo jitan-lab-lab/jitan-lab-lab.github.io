@@ -384,7 +384,10 @@ def build() -> None:
             )
             why_intro = f"{esc(updated_label)}時点で還元率が87〜90%の本を集めると、{n}冊でこうなります。"
         else:
-            adjust_note = "".join(f"<br>※{esc(b['note'])}" for b in adjust_books)
+            uniq_notes = list(dict.fromkeys(b["note"] for b in adjust_books))
+            adjust_note = "".join(f"<br>※{esc(t)}" for t in uniq_notes)
+            if len(adjust_books) > 1 and len(uniq_notes) == 1:
+                adjust_note += f"（計{len(adjust_books)}冊）"
             checklist_note = (
                 f"※{esc(updated_label)}時点の実測では、掲載{n}冊の還元率は{esc(rate_summary)}。"
                 f"{n}冊の上乗せ{rate}%を入れると還元率は{return_pct_label}、差し引きで+{yen(net)}ptになります。"
