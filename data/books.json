@@ -52,12 +52,6 @@
       "points": 611
     },
     {
-      "asin": "B01M4KALVN",
-      "title": "Dr.キリコ～白い死神～ 1 (ヤングチャンピオン・コミックス)",
-      "price": 704,
-      "points": 627
-    },
-    {
       "asin": "B0CM2WT8SZ",
       "title": "Dr.コトー診療所 愛蔵版 1 (アルト出版)",
       "price": 1,
@@ -88,6 +82,13 @@
     {
       "asin": "B08XPXHYLF",
       "title": "なみだ坂診療所 完全版1巻",
+      "price": 1,
+      "points": 0,
+      "note": "冊数調整の1円本（実測1円・0pt）"
+    },
+    {
+      "asin": "B08XPVCLP6",
+      "title": "なみだ坂診療所 完全版3巻",
       "price": 1,
       "points": 0,
       "note": "冊数調整の1円本（実測1円・0pt）"
